@@ -94,7 +94,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "199902c1d8a92315",
@@ -187,8 +188,9 @@
   },
   "active": "92c191be79403469",
   "lastOpenFiles": [
-    "Mission iteration.md",
+    "Untitled.md",
     "weight updates.md",
+    "Mission iteration.md",
     "Sizing loop  Block Gauss-Seidel.md",
     "Overview.md",
     "TASOPT initialization.md",
