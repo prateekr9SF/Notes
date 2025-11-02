@@ -2,41 +2,41 @@ Note: This is a summary of "Stratospheric aerosol injection tactics and costs in
 
 ## Abstract
 
-After surveying an exhaustive list of potential deplyment techniques, we settle upon an aircraft-based delivery system. Unlike the one prior comprehensive study on the topic by [[McClellan]], we conclude that no existing aircraft design, even iwth extensive modifications can reasonably fullfill this mission. However, we also conclude that developing a new, purpose build high altitude tanker with substantial payload capabilities would neither be technlogically difficult nor prohibitively excpensive. 
+After surveying an exhaustive list of potential deployment techniques, we settle upon an aircraft-based delivery system. Unlike the one prior comprehensive study on the topic by [[McClellan]], we conclude that no existing aircraft design, even with extensive modifications can reasonably fulfill this mission. However, we also conclude that developing a new, purpose build high altitude tanker with substantial payload capabilities would neither be technologically difficult nor prohibitively expensive. 
 
 
-We calculate early-year costs of ~ $1500 per ton of material deployed, resulting in average costs of ~2.25 billion per year over the first 15 years of deployment. We firther calculate the number of flights at ~4000 in year one, linearly increasing by ~4000 per year. We conclude that while cheap, such an aircraft-based program would unlikely be a secret, given the need for thousands of flights annually by airliner-szied aircraft operating from an international array of bases. 
+We calculate early-year costs of ~ $1500 per ton of material deployed, resulting in average costs of ~2.25 billion per year over the first 15 years of deployment. We further calculate the number of flights at ~4000 in year one, linearly increasing by ~4000 per year. We conclude that while cheap, such an aircraft-based program would unlikely be a secret, given the need for thousands of flights annually by airline-sized aircraft operating from an international array of bases. 
 
 ## Introduction
-Solar geoengineering is commonly seen to be subject to what some call its incredible economic and, more specifically, its free driver effect: its direct costs are so cheap compared to its potential climate impacts so as to reverse many of the properites of the so-called free-rider problem governing carbon mitigation decisions and climate policy more boradly. 
+Solar geo-engineering is commonly seen to be subject to what some call its incredible economic and, more specifically, its free driver effect: its direct costs are so cheap compared to its potential climate impacts so as to reverse many of the properties of the so-called free-rider problem governing carbon mitigation decisions and climate policy more broadly. 
 
 Here we probe these economic assertions and review the capabilities and costs of various lofting methods intended to deploy sulfates into the lower stratosphere. 
 
-Stratospheric Aerosol Injection would require lofitng hundreds of thousands to millions of tones of material each year to altitudes up to ~ 20 m. Here we seek answers to three questions:
+Stratospheric Aerosol Injection would require lofting hundreds of thousands to millions of tones of material each year to altitudes up to ~ 20 m. Here we seek answers to three questions:
 
 1)  How would such deployment be physically achieved ?
 2)  How much would it cost ?
 3)  How could it be done in secret ? 
 
-[[McClellan]] attempt to provide the first comprehensive answer to this question, publishing results from an earlier Aurora Flight sciences Corporation analysis [[McClellan 2010]]. However, we conclude that aircraft are the only resonable option. Unlike them, we conclude that modified existing business jets are incapable of flying above ~ 16 km, a conclusion confirme directly by the manufacturers of the jets in question. This directly contradicts both [[McClellan]] and [[McClellan 2010]] and [[IPCC]].  The latter demonstrates the large influence [[McClellan 2010]] 's analysis has had on the broader conversation. 
+[[McClellan]] attempt to provide the first comprehensive answer to this question, publishing results from an earlier Aurora Flight sciences Corporation analysis [[McClellan 2010]]. However, we conclude that aircraft are the only reasonable option. Unlike them, we conclude that modified existing business jets are incapable of flying above ~ 16 km, a conclusion confirmed directly by the manufacturers of the jets in question. This directly contradicts both [[McClellan]] and [[McClellan 2010]] and [[IPCC]].  The latter demonstrates the large influence [[McClellan 2010]] 's analysis has had on the broader conversation. 
 
-IPCC states that there is high agreement that aircraft after some modifications could inject millions of tones of $SO_2$ in th elower stratosphere. IPCC cites three studies in support of that statement, including [[McClellan]]. However, both of the other two studies, in turn, base their conclusions, in large part, on [[McClellan]]'s earlier analysis. 
+IPCC states that there is high agreement that aircraft after some modifications could inject millions of tones of $SO_2$ in the lower stratosphere. IPCC cites three studies in support of that statement, including [[McClellan]]. However, both of the other two studies, in turn, base their conclusions, in large part, on [[McClellan]]'s earlier analysis. 
 
-Robock 2009 provides one firther independent analysis, reviewing  capabilities of military fighters and tankers. We agee with Robock 2009 that militart fighters are capable of reaching ~ 20 km but they are incapable of sustained flight at that altitude. 
+Robock 2009 provides one further independent analysis, reviewing  capabilities of military fighters and tankers. We agree with Robock 2009 that military fighters are capable of reaching ~ 20 km but they are incapable of sustained flight at that altitude. 
 
-We firther conclude that no other existing aircraft have the combination of alitude and payload capabilities required for the mission, leading us to design of a new plane. 
+We further conclude that no other existing aircraft have the combination of altitude and payload capabilities required for the mission, leading us to design of a new plane. 
 
 We propose such a plane and call it SAI lofter, describing its basic specifications and providing detailed cost estimates for its design, manufacture, and operation under a hypothesized solar geoengineering scenario of halving the increase in radiative forcing from a date 15 years hence. 
 
-We do not seet to foretell future technological breakthroughts, not do we gurss at costs in 50 or 100 years when next-generation deployment technologies would lkely become available. 
+We do not seek to foretell future technological breakthroughs, nor do we guess at costs in 50 or 100 years when next-generation deployment technologies would likely become available. 
 
-We instead hope to illuminate discussion of direct SAI deplyment costs based on existing technologues, thereby facilitating further benefir-cost comparison and grouding the  free-driver discussion in conrete numbers supported by science-based SAI deployment scenariois and sound aerospace engineering. 
+We instead hope to illuminate discussion of direct SAI deployment costs based on existing technologies, thereby facilitating further benefit comparison and grounding the  free-driver discussion in concrete numbers supported by science-based SAI deployment scenarios and sound aerospace engineering. 
 
 ## Stratospheric aerosol deployment scenario.
 
-We consider a limited SAI deployment scenario intended to cute in half the rate of temperature change from the first year of the program onward. While such a scenrio is less ambitious and less environmentally risky than those aimed at keeping temperatures constant from a certain date forward, it is more ambitious than SAI merely holding the rate of temperature change constant. 
+We consider a limited SAI deployment scenario intended to cut in half the rate of temperature change from the first year of the program onward. While such a scenrio is less ambitious and less environmentally risky than those aimed at keeping temperatures constant from a certain date forward, it is more ambitious than SAI merely holding the rate of temperature change constant. 
 
-We further assume anthropogenically driven radiative forcing of ~ 2.70 W/m^2 by 2030, with an assumed decadal increase of ~.5 W/m^2 that is roughly consistent with the Representative Concentration Pathway scenario. Assuming the desire to cut this rate of increase in half implies the need for SAI to reduce radiative forcing my ~ 0$.25 W/m^2$
+We further assume anthropogenically driven radiative forcing of ~ 2.70 W/m^2 by 2030, with an assumed decadal increase of ~.5 W/m^2 that is roughly consistent with the Representative Concentration Pathway scenario. Assuming the desire to cut this rate of increase in half implies the need for SAI to reduce radiative forcing by ~ 0$.25 W/m^2$
 by the end of the first decade of deployment. 
 
 We focus on SAI using sulfates, not because they are optimal, they many not be, but because the long record of prior analyses on both efficacy and risks of sulfate deployment renders them the best understood and therefore least uncertain material with which to commence in this hypothetical scenario of partial deployment.  In the base case, we assume a top of atmosphere sulfate forcing sensitivity of -0.25 $W/m^2$ per $T g S/year$, a value toward the lower end of recent estimates. 

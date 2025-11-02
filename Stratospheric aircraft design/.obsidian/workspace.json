@@ -14,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Geo-engineering by Bingamann et al..md",
+                "file": "Smith.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Geo-engineering by Bingamann et al."
+              "title": "Smith"
             }
           },
           {
@@ -42,16 +42,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "German Grob/DLR Strato 2C.md",
+                "file": "Geo-engineering by Bingamann et al..md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "DLR Strato 2C"
+              "title": "Geo-engineering by Bingamann et al."
             }
           }
-        ],
-        "currentTab": 2
+        ]
       },
       {
         "id": "e0bbf368bacec538",
@@ -141,7 +140,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "German Grob/DLR Strato 2C.md",
+                "file": "Smith.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -151,7 +150,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for DLR Strato 2C"
+              "title": "Backlinks for Smith"
             }
           },
           {
@@ -160,12 +159,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "German Grob/DLR Strato 2C.md",
+                "file": "Smith.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from DLR Strato 2C"
+              "title": "Outgoing links from Smith"
             }
           },
           {
@@ -189,13 +188,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "German Grob/DLR Strato 2C.md",
+                "file": "Smith.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of DLR Strato 2C"
+              "title": "Outline of Smith"
             }
           }
         ]
@@ -216,15 +215,15 @@
       "bases:Create new base": false
     }
   },
-  "active": "2242ee1a6f5bb481",
+  "active": "5d95d5d93cd0c507",
   "lastOpenFiles": [
+    "Geo-engineering by Bingamann et al..md",
+    "Smith.md",
+    "German Grob/DLR Strato 2C.md",
     "Propulsion system options.md",
     "Jet engine.md",
-    "Geo-engineering by Bingamann et al..md",
     "NASA's existing high-altitude aircraft.md",
-    "German Grob/DLR Strato 2C.md",
     "German Grob",
-    "Smith.md",
     "Overview.md",
     "Screenshot 2025-09-30 at 10.19.51 AM.png",
     "Screenshot 2025-09-30 at 10.12.28 AM.png",

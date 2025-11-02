@@ -1,0 +1,8 @@
+The AIAA Aerodynamic Design Optimization Discussion Group (ADODG) has developed a series of benchmark aerodynamic shape optimization problems, progressively increasing in complexity. Case 4 focused solely on thw ing component of the Common Research Model configuration, and to compensate for the absence of a horizontal tail, imposed a moment coefficient constraint. Notable findings where reported for Case 4, addrrssing both sigle-point and multi-point optimizaiton benchmarks. This case incldued thickness constraints at all locations, testing the optimization framework's robustness in handling shape variations and achieving accurate gradient claculations. However, the resulting wing designs tended to be impractically thin. 
+
+Case 5 builds upon Case 4 by incorporating the full CRM configurations, which incldues the wing, fuselage, and horizontal tail, also known as the Drag Reduction Workshop 4 geometry, drawing from recent experience in optimizing this setup. Be reinstating the fuselage and horizontal tail, Case 5 enables a realistic trim condition via horizontal tail rotation, allowing for a more accurate assessment of the wing's effect on trim drag. 
+
+In addition, Case 5 diffes from the wing-only configuration in that it uses a Reynolds number representative of in-flight conditions, as opposed to the wind tunnel Reynolds number used in Case 4. The thickness constraint was modified to preven thickness reduction relative to the baseline CRM wing, as noted in ref. Lastly, two off-design conditions were introduced to address practival operational requirements beyond the design point. 
+
+Review of [[Aerodynamic shape optimization of common research model wing-body-tail configuration]]
+
