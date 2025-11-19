@@ -16,7 +16,7 @@ controls where and how each basis function $N_{i,p}(u)$ starts and ends.  Two va
 	2). Non-uniform: knots closer together $\rightarrow$ local control and corners
 hence the term $Non-Uniform$ in NURBS
 
-Ulike pure B-splines, NURBS are rational because of the divison by a weighted sum. The rational term allows NURBS to represent exact conic sections like circles, ellipses, parabolas, something ordinary polynomials cannot. 
+Unlike pure B-splines, NURBS are rational because of the divison by a weighted sum. The rational term allows NURBS to represent exact conic sections like circles, ellipses, parabolas, something ordinary polynomials cannot. 
 
 A NURBS surface is just a tensor product of two NURBS curves:
 

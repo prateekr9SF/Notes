@@ -15,10 +15,10 @@ When designed for high altitude flights, the distinctions between the two become
 Both require large amounts of air, but thre are major differences between them concerning airflow usage:
 
 	The turbine engine ingests large amounts of air whose heat of compression is retained in the cycle
-	The turbocharged reciprocating engine compresses only a small fraction of the air it ingests, and uses the remainder only for heat rejection. Heat rejection incldues what is lost to engine oil and coolant, plus the unducton air stream's heat of compresion. The turbine engine rejects almist all if its waste heat in the cycle exhaust, while the turbocharged reciprocating engine rejects a signifiant fraction of its waste heat to the engine oil and coolant. 
+	The turbocharged reciprocating engine compresses only a small fraction of the air it ingests, and uses the remainder only for heat rejection. Heat rejection incldues what is lost to engine oil and coolant, plus the unducton air stream's heat of compresion. The turbine engine rejects almost all of its waste heat in the cycle exhaust, while the turbocharged reciprocating engine rejects a signifiant fraction of its waste heat to the engine oil and coolant. 
 
 
-At low altitudes, the turbine engine can generate 2-5 times higher poer density  than the reciprocating engine as long as inlet air mass flow is adequte. Mass flow is easily obtained at low altitudes where air densities are high, and is achievable at higher altitudes by flying at faster speeds using inlet precompression. 
+At low altitudes, the turbine engine can generate 2-5 times higher power density  than the reciprocating engine as long as inlet air mass flow is adequate. Mass flow is easily obtained at low altitudes where air densities are high, and is achievable at higher altitudes by flying at faster speeds using inlet pre-compression. 
 
 ### Limitation of turbine engine
 
@@ -50,7 +50,7 @@ The turbocharged reciprocating engine is technically quite competitive with the 
 
 While it must be augmented with multiple stages of turbocharging and inter-cooling for atmosphere pressure/density compensation, the reciprocating engine's weight growth with altitude is not as rapid as the pure turbine engine's mainly because the turbomachnery needed to raise the OPT is confined to the induction air, which is less than 1/10th the overall air consumption. 
 
-The highest altitude potential accuses to the spark ignited gasoline engine since it burns a nearly stoichiometric fuel air mixture, thus maximizing induction ir utilization. 
+The highest altitude potential accuses to the spark ignited gasoline engine since it burns a nearly stoichiometric fuel air mixture, thus maximizing induction for utilization. 
 
 Furthermore, its exhaust gases are hot enough to yield enthalpy which is needed to provide the turbocharger compressor work. Intake pressurization is accomplished by multiple stage units aranged in cascade, so that as altitude increases and ambient pressure decreases, the increasing pressure ratio across the turbine increases enthalpy extraction, roughly balancing the increased compressor loading. 
 
@@ -71,9 +71,9 @@ These same trends were also observed with specialized turboprop units designed f
 
 ![[Screenshot 2025-09-30 at 10.12.28 AM.png]]
 
-These performance advantages may be ecploited to a limited extent, but due to the increasing size and weight of ancillaries required to maintain altitude performance, the power-plant eventually becomes tom heavy to be supported by the wing loading available. 
+These performance advantages may be exploited to a limited extent, but due to the increasing size and weight of ancillaries required to maintain altitude performance, the power-plant eventually becomes tom heavy to be supported by the wing loading available. 
 
-In order to illustrate how size and weight are increasing, the table above presents a weight breakdown for a triply turbocharged > 80k ft altitude power plant based on a Rotax engine core. This breakdown should be compared to an equivalent weiht break-down for the single stage turbocharged Rotax engine that is designed for 15k ft. 
+In order to illustrate how size and weight are increasing, the table above presents a weight breakdown for a triply turbocharged > 80k ft altitude power plant based on a Rotax engine core. This breakdown should be compared to an equivalent weight break-down for the single stage turbocharged Rotax engine that is designed for 15k ft. 
 
 [[NASA's airframe/propulsion studies]] indicate that for subsonic airframes using modern composite materials, the maximum altitude potential for subsonic flight will be limited by power-plant growth to about 90k ft. (see the no-fly zone below)
 

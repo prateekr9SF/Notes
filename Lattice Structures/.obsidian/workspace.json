@@ -1,0 +1,210 @@
+{
+  "main": {
+    "id": "f0dfbd79ba1bdd4f",
+    "type": "split",
+    "children": [
+      {
+        "id": "ea458a1ae3077f7a",
+        "type": "tabs",
+        "dimension": 58.99725274725275,
+        "children": [
+          {
+            "id": "672b022ecf72208d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Aerospace applications of lattice structures.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Aerospace applications of lattice structures"
+            }
+          }
+        ]
+      },
+      {
+        "id": "6c7c34bcdab9f3ac",
+        "type": "tabs",
+        "dimension": 41.00274725274725,
+        "children": [
+          {
+            "id": "0c016cad9745495a",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "28ee3022b889bf8a",
+    "type": "split",
+    "children": [
+      {
+        "id": "530f82b3be89cd91",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0684230c8441b3a1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "3bd196b5ae82f2dd",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "d1528497e889c4a2",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "187798921c53d844",
+    "type": "split",
+    "children": [
+      {
+        "id": "9961bc334345f78c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "78e8ef3de85e5efb",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Aerospace applications of lattice structures.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Aerospace applications of lattice structures"
+            }
+          },
+          {
+            "id": "9dd8164b6cd85c00",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Aerospace applications of lattice structures.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Aerospace applications of lattice structures"
+            }
+          },
+          {
+            "id": "6422626445033661",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "c8635d600a30307b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Aerospace applications of lattice structures.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Aerospace applications of lattice structures"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "672b022ecf72208d",
+  "lastOpenFiles": [
+    "A systematic review of design for additive manufacturing of aerospace lattice structures Current trends and future directions.md",
+    "Aerospace applications of lattice structures.md",
+    "Topology optimization for Lattice structures.md",
+    "Lattice design optimization methods.md",
+    "Topology optimziation for Lattice structures.md",
+    "Screenshot 2025-11-18 at 4.50.32 PM.png",
+    "Overview.md",
+    "Cell topologies.md",
+    "Screenshot 2025-11-18 at 4.02.46 PM.png",
+    "Lattice types.md",
+    "Lattice structures.md",
+    "Screenshot 2025-11-18 at 3.45.50 PM.png",
+    "Foams.md",
+    "Honeycombs.md",
+    "Screenshot 2025-11-18 at 3.43.06 PM.png",
+    "Screenshot 2025-11-18 at 3.40.34 PM.png",
+    "Screenshot 2025-11-18 at 3.36.41 PM.png"
+  ]
+}
