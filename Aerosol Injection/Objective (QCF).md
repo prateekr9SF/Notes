@@ -1,4 +1,4 @@
-VatistasThe ability of sulfate aerosols to cool the planet depends very strongly on their size. The optimal aerosol diameter is about 0.5 $\mu$m
+sThe ability of sulfate aerosols to cool the planet depends very strongly on their size. The optimal aerosol diameter is about 0.5 $\mu$m
 
 	Smaller particles cannot scatter light efficiently
 	Larger particles have low scattering efficiency and also short lifetimes as they fall out of the stratosphere too rapidly

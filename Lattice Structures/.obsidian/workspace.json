@@ -4,39 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "ea458a1ae3077f7a",
+        "id": "9a020a2d2b17a1eb",
         "type": "tabs",
-        "dimension": 58.99725274725275,
         "children": [
           {
-            "id": "672b022ecf72208d",
+            "id": "5d4d83f1db2fb2bb",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Aerospace applications of lattice structures.md",
+                "file": "Lattice structures for heat conduction.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Aerospace applications of lattice structures"
-            }
-          }
-        ]
-      },
-      {
-        "id": "6c7c34bcdab9f3ac",
-        "type": "tabs",
-        "dimension": 41.00274725274725,
-        "children": [
-          {
-            "id": "0c016cad9745495a",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "title": "Lattice structures for heat conduction"
             }
           }
         ]
@@ -96,7 +78,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "187798921c53d844",
@@ -112,7 +95,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Aerospace applications of lattice structures.md",
+                "file": "Lattice structures for heat conduction.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -122,7 +105,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Aerospace applications of lattice structures"
+              "title": "Backlinks for Lattice structures for heat conduction"
             }
           },
           {
@@ -131,12 +114,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Aerospace applications of lattice structures.md",
+                "file": "A systematic review of design for additive manufacturing of aerospace lattice structures Current trends and future directions.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Aerospace applications of lattice structures"
+              "title": "Outgoing links from A systematic review of design for additive manufacturing of aerospace lattice structures Current trends and future directions"
             }
           },
           {
@@ -160,13 +143,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Aerospace applications of lattice structures.md",
+                "file": "A systematic review of design for additive manufacturing of aerospace lattice structures Current trends and future directions.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Aerospace applications of lattice structures"
+              "title": "Outline of A systematic review of design for additive manufacturing of aerospace lattice structures Current trends and future directions"
             }
           }
         ]
@@ -187,19 +170,25 @@
       "bases:Create new base": false
     }
   },
-  "active": "672b022ecf72208d",
+  "active": "5d4d83f1db2fb2bb",
   "lastOpenFiles": [
+    "Untitled 1.canvas",
+    "Lattice structures for heat conduction.md",
     "A systematic review of design for additive manufacturing of aerospace lattice structures Current trends and future directions.md",
-    "Aerospace applications of lattice structures.md",
+    "Untitled.canvas",
     "Topology optimization for Lattice structures.md",
+    "Lattice types.md",
+    "Cell topologies.md",
+    "Lattice structures.md",
     "Lattice design optimization methods.md",
+    "Aerospace applications of lattice structures.md",
+    "Challenges in topology optimization of lattice structures.md",
+    "Summary.md",
+    "Lattice structure modeling and selection.md",
     "Topology optimziation for Lattice structures.md",
     "Screenshot 2025-11-18 at 4.50.32 PM.png",
     "Overview.md",
-    "Cell topologies.md",
     "Screenshot 2025-11-18 at 4.02.46 PM.png",
-    "Lattice types.md",
-    "Lattice structures.md",
     "Screenshot 2025-11-18 at 3.45.50 PM.png",
     "Foams.md",
     "Honeycombs.md",
