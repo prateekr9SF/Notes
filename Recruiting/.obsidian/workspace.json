@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Funding.md",
+                "file": "Faculty position recruitment notes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Funding"
+              "title": "Faculty position recruitment notes"
             }
           }
         ]
@@ -201,9 +201,9 @@
   },
   "active": "a289e37de0a9ee6a",
   "lastOpenFiles": [
-    "Serivice.md",
-    "Faculty position recruitment notes.md",
     "Teaching.md",
-    "Funding.md"
+    "Serivice.md",
+    "Funding.md",
+    "Faculty position recruitment notes.md"
   ]
 }

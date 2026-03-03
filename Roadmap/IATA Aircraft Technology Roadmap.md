@@ -41,7 +41,7 @@ To reduce induced drag, longer and thinner wings with smart wing tip devices are
 
 Further reductions in weight can be achieved by continuing to pursue the introduction of composite materials, particularly on the narrow body market. 
 
-Additive manufacturing, a novel manufacturing method analogous to 3D printing, can allow the production of lighter parts with shapes that were not possible with traditional anufacturing methods. 
+Additive manufacturing, a novel manufacturing method analogous to 3D printing, can allow the production of lighter parts with shapes that were not possible with traditional manufacturing methods. 
 
 Structural health management can allow smaller and lighter parts whose performance and integrity are constantly monitored. 
 

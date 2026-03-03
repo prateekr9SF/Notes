@@ -8,7 +8,7 @@
         "type": "tabs",
         "children": [
           {
-            "id": "cc3ea577d21a4bff",
+            "id": "7a138e3c49a307d0",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -20,21 +20,8 @@
               "icon": "lucide-file",
               "title": "Overview"
             }
-          },
-          {
-            "id": "7a138e3c49a307d0",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.10.6"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.10.6"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -107,6 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Overview.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -116,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for Overview"
             }
           },
           {
@@ -180,15 +168,15 @@
       "bases:Create new base": false
     }
   },
-  "active": "7a138e3c49a307d0",
+  "active": "868cf9badbcbf6cf",
   "lastOpenFiles": [
-    "Weight update.md",
-    "Overview.md",
-    "Gauss-Seidel method.md",
-    "Surface Airloads.md",
     "Aerodynamics.md",
+    "Gauss-Seidel method.md",
     "Wing planform.md",
     "wing loading scale.md",
-    "Screenshot 2025-10-20 at 2.26.42 PM.png"
+    "Weight update.md",
+    "Surface Airloads.md",
+    "Screenshot 2025-10-20 at 2.26.42 PM.png",
+    "Overview.md"
   ]
 }

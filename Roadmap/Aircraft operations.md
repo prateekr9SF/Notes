@@ -1,6 +1,9 @@
+
+[[FAA Airtraffic revamp]]
+
 How aircraft are flown through the skies can make a great impact on the efficiency of each individual flights. Whilst improvements in operations (the way aircraft are flown) and infrastructure will not provide the largest contributions to long-term $CO_2$ reduction, their impact can be significant. 
 
-While the overall emissions reductions from operations and infratructure efficiency improvements will-by themselves-not be sufficient to meet the goal, these measures can often be implemented at scale faster than aircraft-level technologies (that are constrained by the rate of entry of aircraft into the fleet) and therefore the impacts from operations and infrastructure efficiency improvements can be significant contributors, particularly in the near term. 
+While the overall emissions reductions from operations and infrastructure efficiency improvements will-by themselves-not be sufficient to meet the goal, these measures can often be implemented at scale faster than aircraft-level technologies (that are constrained by the rate of entry of aircraft into the fleet) and therefore the impacts from operations and infrastructure efficiency improvements can be significant contributors, particularly in the near term. 
 
 Aircraft operations (airline and aircraft operator focus) include measures such as reduction of weight, improvements in aerodynamics of in-service aircraft and use of systems to improve efficiency during the operation of aircraft. In the short-term, these elements will lay a crucial role to being down emissions, but this only has a limited impact on longer-term emissions trajectories, as opportunities for these efficiency measures are fully exploited in the early years. 
 

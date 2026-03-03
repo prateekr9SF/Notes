@@ -1,91 +1,72 @@
 ## Abstract
 
-The blended wing body is an aircraft configuration that has the potential to be more efficient than conventional large transport aircraft configurations with the same capability. However, the design of the blended wing is challenging due to the tight coupling between the aerodynamic performance, trim, and stability. 
+The design of blended wing is challenging due to the tight coupling between aerodynamic performance, trim and stability. Other design challenges incldue the nature and number of the design variabels invoved, and the transonic flow conditions. 
 
-A total of 273 design variables: twist, airfoil shape, sweep, chord and span, are considered. The $C_D$ at the cruise condition is minimized subject to lift, trim, static margin and center plane bending moment constraints. 
+The $C_D$ is minimized subject to lift, trim, static margin, and center plane bending moment constraints. 
 
-The study investigates the impact of the various constraints and design variables on optimized blended-wing-body configurations. The lowest drag among the trimmed and stable configurations is obtained by enforcing a 1\% static margin constraint, resulting in a nearly elliptical spanwise lift distribution. Trim and static stability are investigated at both on- and off-design flight conditions. The single-point designs are relatively robust to the flight conditions, but further robustness is achieved through a multipoint optimization. 
+The lowest $C_D$ among the trimmed and stable configurations is obtained by enforcing a $1\%$ static margin constraint, resulting in a nearly elliptical spanwise lift distribution. 
 
-## Introduction
+## Optimization problem formulation
+### Objective function
 
-One of the most promising ways to reduce fuel burn is to use an unconventional aircraft configuration. Unconventional aircraft configurations, such as the blended wing body, have the potential to significantly reduce the emissions and noise of future large transport aircraft [[Liebeck BWB]]. 
+For the optimization studies, we minimize the drag coefficient at the nominal cruise condition, subject to a $C_L$ constraint. The $C_D$ is given by the RANS solutions. The cruise $C_L$ is constrained to $C_L:0.206$. The chosen $C_L$ is similar to that of the first generation Boeing BWB [[Liebeck BWB]], assuming a cruise altitude of 35,000 ft and a cruise Mach of 0.85. 
 
-The BWB configuration, also known as the hybrid wing body, is characterized by an airfoil-shaped center-body that integrates payload, propulsion, and control surfaces. Compared to the classic tube-and-wing configuration, the BWB has superior aerodynamic performance (add ref):
+Because both the $C_L$ and $C_D$ use the whole planform area as reference area, this results in a lower wing loading and lift coefficient. 
 
-	1) The reduction in wetted area substantially reduces the skin friction drag
-	2) All lifting design reduces the wing loading and improves the spanwise lift distribution
-	3) Smooth blended wing centerbody intersection reduces the interfeence drag
-	4) Area rule shape of the BWB reduces the wave drag at high transonic speed. 
+## Design Variables
 
-The center-body provides a substantial portion of the total lift, thus reducing the wing loading. The low wing loading ensures excellent low-speed characteristics as well, making heavy high-lift mechanism, such as the double-slotted flaps, redundant. 
+A total of 240 shape variables are distributed on the lower and upper surfaces of the FFD volume. The large number of shape variables provides more degrees of freedom for the optimizer to exlore, and this allows us to fine tune the sectional airfoil shape and the $t/c$ at each spanwise station. 
 
-The cross-sectional area of the BWB is similar to that of the Sears-Haack body, which results in lower wave drag at transonic speeds, according to Whitcomob's area rule (add ref). 
+The next set of design variables is the spanwise twist distribution. We use 10 sectional twist design variables. The center of the twist rotation is fixed at the reference axis, which is located at the quarter chaord of each section. The twist variables provide a way for the optimzier to minimize $C_{D_i}$ by controlling the spanwise lift distribution and a way to satisfy the center plane bending moment constraint. 
 
-However, the design of BWB configurations introduces new challenges:
+We also consider planform variables, which can contribute to the reduction of wave drag. The sweep angle, chord length, and the width of the centerbody are kept constant; only the planform variables of the outer wing are used as design variables.
 
-	1.) The main problem is that, because the BWB does not have a horizontal tail, the pressure distributions over the centerbody and wings must be carefully designed to maintain trim and the desired static margin. 
-	
-	2.) The thick arifoil shape of the centerbody also makes it a challenge for the BWB to achieve low drag wile generating sufficient lift at a reasonable deck angle.
+The outer wing is defined as the outer 60% of the total span, where the wing-centerbody blending region ends. 
 
-Thus, there are critical tradeoffs between aerodynamic performance, trim and stability. 
+The outer wing is divided into seven sections. Each section has an indenpendent set of planform variables, which are the sweep angle, chord length, and the span of the section. 
 
-Several authors have investigated the design optimization of the BWB configuration. Liebeck (add ref) and Wakayama (add ref) presented the MDO of the Boeing BWB 450. They used a lattice model and monocoque beam analysis, and they also considered the trim stability of the BWB. 
+At the conceptual and prlimianry design stages, the CG location should be optimzied subject to trim and longitudinal stability constraints to minimize the trim drag.  Thus we use the CG location as a design variable that is allowed to move between 30% MACH and 50% MAC.  In out case, this variable represents the CG of the centerbody and the associated systems and payload.  The CG of the wings is considered separately and is a function of the wing planform shape. 
 
-Qin et al (add ref) performed an aerodynamic optimization of the European MDO BWB (MOB) geometry, including inverse design and 3D shape optimization with a trim constraint. They optimized the design in three dimensions using an Euler =-based computational fluid dynamics. 
+We add some auxilary design variabels to facilitate the formulation of the optimization problem. The angle of attack variable ensures that the lift coefficient constraint can be satisfied. 
 
-Peigin and Epstein (add ref 9) used a genetic algorithm and reduced-order methods to perform a multipoint drag optimization of the BWB with 93 design variables. They used a full Navier -Stokes analysis with reduced-order methods. 
+The angle of attack variable ensures that the $C_L$ constraint is satisfied. We use an individual design feasible approach to update MAC. This requires the addition of a target variable and a compatibility constraint. With the IDF approach the geometry manipulation and computation of MAC can be decoupled feom the aerodynamic solver. Therefore, the senitivity of MAC is also decoupled from the aerodynamic solver, which significantly simplifies the optimization problem. 
 
-Kuntawale (add ref) and Kuntawale at al (add ref) studied BWB planform and shape drag minimization using Euler CFD with an adjoint implementation. 
+### Constraints
 
-Mehut at al ( add ref) performed a shape optimization of AVECA flying wing planform subject to a low speed takeoff rotational constraint. They optimized a total of 151 design variables, and they used CFD with a frozen turbulence RANS adjoint to compute the gradient. 
+We implement several geometric constraints. First we imopose thickness constraints from the 5% chord at the LE to the 95% chord near the TE. A total of 400 thickness constraints are imposed in a 20 x 20 grid. The constraints have a lower bound of 70% of the baseline thickness and no upper bound. These constraints ensure sufficient height in the centerbody cabin and sufficient fuel volume. 
 
-Mader and Martins (add ref) studied the Euler-based shape optimization of a flying wing considering trim, bending moment constraints, and both static and dynamic stability constraints. Using a minimum induced drag planform as a reference, they studied the effect of the various constrains on the optimal designs.
+The LE thickness constraint allows for the installation of slats, and the TE thickness is limited due to manufacturing constraints. 
 
-Their results showed that, at subsonic and moderate transonic speeds, the static constraints can be satisfied with airfoil shape variables alone using a reflex airfoil. However, at high transonic speeds, or when considering dynamic stability constraints, the optimal designs required sweep, twist, and airfoil shape variables to minimize the drag while satisfying the constraints. 
+The total volume of the centerbody and the wing is also constrained to met the volume requirements for the cabin, cargo and systems such that each pair of shape variabels on the LE and TE can move only in opposite directions with equal magnitudes, so that twist cannot be generated with the shape design variabels. 
 
-Lyu and Martins ( add ref) investigated the BWB shape optimization with bending moment, trim and static margin constraints using Euler CFD, including planform optimization. 
+Because of the absence of a structrual model, we use the bending moment at the center plane as a surrogate for the structrual weight trade-off and to prevent unrealistic spanwise lift distributions and wing spans. 
 
-They followed this with a similar study that used a RANS solver, which provided the basis for the present study. 
+In addition, the BWB has to be trimmed at each flight condition. Ideally, the aircraft is trimmed at the nominal cruise condition without requiring control surface deflection. 
 
-Reist and Zingg (add ref) studied the aerodynamic shape optimization of a short range regional BWB with Euler CFD. 
+There are several ways to trim a flying wing: 
+	a) By unloading wingtip on a swept wing
+	b) By adding reflex to the airfoils at the TE
+	or by a combination of both. 
 
-What is missing is a comprehensive and systematic study of a BWB configuration that investigates the design trade-offs between aerodynamic performance, trim, stability, as well as structural considerations, with appropriate fidelity. 
+Longitudinal stability is also a particulalry important design consideration for the BWB configuration. With the absence of a coventional empennage, it is not immediately obvious how to best achive a positive static margin for a BWB aircraft. The goal is to maintain a positive static margin for all flight conditions. We constrainted the static margin to be greater thatn 1%. 
 
-In this case, the appropriate fidelity is RANS CFD: whereas Euler-based optimization can provide design insights, the resulting optimal shapes are significantly different from those obtained with RANS, and Euler-optimized shapes tend to exhibit non-physical features such as sharp pressure recovery near the trailing edge. 
+The static margin $K_n$ can be calculated as the ratio of the moment and the lift derivatives $$K_n = -\frac{C_{M_{\alpha}}}{C_{L_{\alpha}}}$$
 
+We calculate the moment and lift derivatives using finite differneces with an angle of attack step size of 0.1 degrees. 
 
-We explore the effect of trim constraint, bending moment constraint, required static margin, and center of gravity location on the BWB optimal shape. We also investigate the impact of multipoint design optimization. 
+The static margin constraint incrus an additional computational cost. For each iteration, one additional flow solution and two additional adjoint solutions are required. Both the flow and adjoint solutions have to be converged more accurately than usualy to obtain an accurate static margin gradient.  This is particulalry important for static margin gradients with respect to shape variables because they have relatively small magnitudes comapred to other gradients. 
 
-## Conclusions
+## Study 0: Baseline Optimization
 
-A series of RANS-based aerodynamic shape optimization study of a BWB configuration was presented to understand the tradeoffs between aerodynamic performance, and constraints on trim, stability, and bending moment. 
+To achieve a reasonable comparison for the optimization studies, we perform a baseline optimziation by minimizing drag with respoct t the spanwise twist distribution subject to a lift constraint. 
 
-These studies also explored the effect of considering different sets of aerodynamic shape design variables (twist, airfoil shape, and planform shape) in the design optimization. 
+The airfoil profiles are the same as for the original geometry. The improved baseline has a drag nine counts lower than that of the untwisted baseline. 
 
-The BWB configurations obtained in studies 0 and 1 had the lowest drag coefficient, but they are impractical because they are not trimmed. The airfoil design variables proved essential to the reduction of the shock on the upper surface and the wave drag associated with it.
+The improved baseline can still be improved upon, especially through changes in sectional airfoil shape. The sensitivity of the drag and lift with respect to the airfoil can be visualized through a sensitivity contour plot shown below:
 
-The enforcement of the trim constraint in study 2 caused a 5.6% increase in $C_D$. By moving the CG aft from 40% MAC to 50% MAC, this drag penalty was reduced to 2.3%, but resulted in a negative static margin (-1.8 %)
+![[Screenshot 2026-01-23 at 8.10.34 PM.png]]
+The regions with the higest gradient of $C_D$ are near the shock on the upper and lower surfaces. This indicates that shock reduction throigh local shape changes is the major drives in reducing $C_D$ at the beginning of the optimization. 
 
-Study 3 provides the best compromise between performance and stability by enforcing a small static margin that can be tolerated in a commercial airplane (1%) and including the CG position as a design variable. This resulted in a trimmed configuration that exhibits nearly elliptical lift distribution and the lowest drag among the trimmed stable designs. This was achieved by a combination of washout and reflex airfoils determined by the optimizer to be the best. 
+As for $C_L$, a high positive gradient is observed near the LE, indicating that moving in the positive y direction increases $C_L$. A high negative derivative is observed in the aft of the centerbody, indicating that moving the aft portion in the negative y direction increases $C_L$. 
 
-The optimized BWB at off-design flight conditions was also investigated by analyzing it for a range of Mach numbers while enforcing trim. The optimized design exhibited significantly lower drag over the entire transonic regime when compared to the baseline. In the optimized design, a low trim drag at high speeds ad a high trim drag at low speeds was observed, which was the opposite of the baseline BWB trend. 
-
-In study 5, the design space was further explored by adding wing planform design variables to the optimization while enforcing a center plane bending moment constraint. The addition of planform variables increased the span by 3% and reduced the sweep angle by 4 degrees. This demonstrated the benefit of simultaneously optimizing the planform and shape, and highlighted the importance of aero-structural considerations. 
-
-One of these considerations is the structural weight increase incurred by increases in span or sweep, which were addressed by enforcing the bending moment constraint. 
-
-Th results showed that, when the bending moment constraint was reduced to 60% of the baseline value, the optimal design exhibited negative loading at the wing tips. 
-
-Finally, the effect of multipoint optimization was studied in the Study 6. The contours of $ML/D$ for the twist-optimized baseline, single point optimum and multipoint optimum were also compared. These contours showed that the maximum $ML/D$ occurs at a lower cruise Mach number and higher $C_L$ than the design flight conditions, indicating that the configuration should either fly higher or have a smaller planform area. Nevertheless, the aerodynamic shape optimization successfully moved the $ML/D$ peak toward the design points, and flattened the peak in the multipoint case. 
-
-In the case of the BWB in particular, the optimal combination of the wing twist, and airfoil reflect to obtain the lowest drag while satisfying trim, stability and structural constraints is not obvious, but numerical optimization can help designers find the best possible configuration. 
-
-
-
-
-
-
-
-
-
-
+In addition, the regions with high derivative values on the lower and upper surfaces are offset longitudinally, which suggest that airfoil camber on the centerbody can further increase $C_L$. 

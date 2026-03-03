@@ -1,4 +1,4 @@
-As of 1987, a patent was obtained by Lanchester for vertical surfaces at the wing tips. SInce that time, a number of theoretical analyses have indicated the significant improvements possible with non-planar systems including vertical surfaces at the tip (add refs). 
+As of 1987, a patent was obtained by Lanchester for vertical surfaces at the wing tips. Since that time, a number of theoretical analyses have indicated the significant improvements possible with non-planar systems including vertical surfaces at the tip (add refs). 
 
 On the bases of these theoretical encouraging studies, a number of experimental investigations of various end plates at the wing tips have been made. Usually, these surfaces have reduced the drag at very high lift coefficients but have resulted, at best, in only slight reductions in drag near cruise lift conditions. Near cruise conditions, the $C_{Dv}$ increments associated with the end plates were nearly as great as the reduction in $C_{Di}$. 
 

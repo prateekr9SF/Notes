@@ -11,26 +11,26 @@ It is estimated that it takes around seven years for a new aircraft type to achi
 ## Exploring the scenarios
 
 A broad scope of the different technologies contributes to aircraft fuel efficiency improvement and emissions reduction, mainly from the :
-1. Airframe aerodynamics, lightweight materials, structures, equipement, systems, new configurations, energy management and electrification. 
+1. Airframe aerodynamics, lightweight materials, structures, equipment, systems, new configurations, energy management and electrification. 
 2. Propulsion systems: engine architecture, thermal and propulsive efficiency, combustion technologies, advanced materials, electrification. 
 
 In order to reduce complexities, five technology scenarios were developed to feed into the broader Waypoint 2050 scenarios work. There were based on. new aircraft being developed for each of eight general sizes of aircraft, fro 50 seats up to 650 seats. 
 
-For each scenario except T1: three cases (minimum, mean and maximum efficiency improvement) were developed and assessed. In addition, continous technological improvement (thoose efficiency developments within an aircraft production cycle as performance packages are released for the same aircraft type) over time of 0.2% per annum were assessed and incldued in the modeling. 
+For each scenario except T1: three cases (minimum, mean and maximum efficiency improvement) were developed and assessed. In addition, continuous technological improvement (choose efficiency developments within an aircraft production cycle as performance packages are released for the same aircraft type) over time of 0.2% per annum were assessed and included in the modeling. 
 
 ### T1 Baseline:
 	As older aircraft are retired, they are only replaced with aircraft that have entered serive already, or are about to enter serive. Using conventional liquid jet fuel or sustainable aviation fuel. This scenarios is not a realistic view of the future but sets a baseline for the fleet evolution. 
 ### T2 Conservative evolutionary technologies only
 	A new generation of aircraft follow the current models (above), but still with an evolution of the standard tube and wing configuration with turbofan engine propulsion system. Using conventional liquid jet fuel or sustainable aviation fuel. 
 ### T3 New configurations
-	Revolutionary configurations aof aircraft incorporating new structural elements such as the strut-braced wing or blended wing body; and ipen rotor engine concepts. Using conventional liquid jet fuel or sustainable aviatio fuel. 
+	Revolutionary configurations of aircraft incorporating new structural elements such as the strut-braced wing or blended wing body; and open rotor engine concepts. Using conventional liquid jet fuel or sustainable aviation fuel. 
 
 ### T4 Towards electrification
-	Technology shoft towards electric propulsion using battery systems (likely below 100 seats) and hybrid systems (for larger aircraft), entering the fleet from 2035-2040. Will require coordinated effort by all parts of the sector, not just manufacteres, due to the new energy systems being required. 
+	Technology shift towards electric propulsion using battery systems (likely below 100 seats) and hybrid systems (for larger aircraft), entering the fleet from 2035-2040. Will require coordinated effort by all parts of the sector, not just manufacteres, due to the new energy systems being required. 
 
 ### T5 Aspirational technology
 
-	A revolutionary shift towards zero emissions aircraft (potentially hydrogen) for the narrow body segment from 100 to 200 seats. This also assumed electrification of the small aircraft segment and hybridisation of the larger aircraft segments. Thi shift would occur earlier (from 2030) and for larger aircraft than the T4 scenario. Will require coordinated efforts by all parts of the sector, not just manufactoers, due to new energy systems being required. 
+	A revolutionary shift towards zero emissions aircraft (potentially hydrogen) for the narrow body segment from 100 to 200 seats. This also assumed electrification of the small aircraft segment and hybridisation of the larger aircraft segments. This shift would occur earlier (from 2030) and for larger aircraft than the T4 scenario. Will require coordinated efforts by all parts of the sector, not just manufacturers, due to new energy systems being required. 
 
 
 ## How different technology scenarios can impact growth in $CO_2$ emissions (add ref 57). 
@@ -52,6 +52,7 @@ The T2 scenario explores some of the evolutions in aircraft desgin that could he
 3. Very high bypass ratio engines: A larger fan allows for the engine to exhaust more air at a lower speed, improving the propulsive efficiency. In operation -> GEnx, Trent1000, LEAP, PW1000. This level of bypass ratio, or slightly higher, has become the stadard for larger commerical aircraft. Additional increases in bypass ratio are possible with new aircraft designs configured to accomodate larger engines- understanding there is a trade between engine efficiency vs. engine weight and drag that limits the optimum ratio. 
 
 4. Composite structes for wing and fusealge: Large metal aircraft structures replaced by light-weight composite materials. In operation on many aircraft, but with extensive use on new models such as the Boeing 787, A350. Application could be extended to even more parts of the aircraft. 
+
 5. Wingtip devices: Small structures mounted on the wingtips to improve aerodynamics. In operation on most aircraft today, but improved models are continually being develoepd to improve efficincy further. Some older aircraft without such deviced can have them retro fitted. 
 6. Riblets: Small grooves on the aircraft surface which reduce the drag caused by flying through the air. Have been tested to be efficient, but some endurance issues remain before being able to enter into operation, could be available soon also for retrofit. 
 7. Active load alleviation: Gust and manoeuvre load forces are reduced by suitable flap deflection; this allows less massive wing strucure. Technology available, mass benefits can be sued for a new aircraft design. 
