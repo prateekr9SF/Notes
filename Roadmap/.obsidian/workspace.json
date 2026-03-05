@@ -4,45 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "3bef660a4991f26d",
+        "id": "1c8c7573af2718f7",
         "type": "tabs",
         "children": [
           {
-            "id": "53f3f952f9b15a18",
+            "id": "362ef33d82bf8862",
             "type": "leaf",
             "state": {
-              "type": "graph",
+              "type": "empty",
               "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
-          },
-          {
-            "id": "64ef1c79c8cd31bf",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
-          },
-          {
-            "id": "a3498d69e5454395",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Data-Driven Analysis of Global Cruise Fuel Inefficiency.md",
-                "mode": "source",
-                "source": false
-              },
               "icon": "lucide-file",
-              "title": "Data-Driven Analysis of Global Cruise Fuel Inefficiency"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -190,8 +165,9 @@
       "bases:Create new base": false
     }
   },
-  "active": "a3498d69e5454395",
+  "active": "362ef33d82bf8862",
   "lastOpenFiles": [
+    "Data-Driven Analysis of Global Cruise Fuel Inefficiency.md",
     "Feasibility Analysis and Fuel Burn Benefits of Relaxing Constraints in High Altitude Cruise.md",
     "Travnik.md",
     "Aircraft operations.md",
@@ -204,7 +180,6 @@
     "Waypoint 2050.md",
     "Travel Impact Model.md",
     "Google Travel Impact Model",
-    "Data-Driven Analysis of Global Cruise Fuel Inefficiency.md",
     "Screenshot 2025-10-28 at 10.57.02 AM.png",
     "Screenshot 2025-10-27 at 11.29.22 PM.png",
     "Screenshot 2025-10-19 at 8.42.43 PM.png",

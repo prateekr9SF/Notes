@@ -6,7 +6,7 @@
       {
         "id": "066f81c4b7ffab57",
         "type": "tabs",
-        "dimension": 62.56345177664975,
+        "dimension": 62.56345177664976,
         "children": [
           {
             "id": "5d95d5d93cd0c507",
@@ -28,12 +28,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Propulsion system options.md",
+                "file": "Conceptual engine design.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Propulsion system options"
+              "title": "Conceptual engine design"
             }
           },
           {
@@ -218,22 +218,30 @@
   },
   "active": "5ea42405a169123d",
   "lastOpenFiles": [
+    "Screenshot 2026-03-03 at 8.05.19 PM.png",
+    "Screenshot 2026-03-03 at 7.45.19 PM.png",
+    "Screenshot 2026-03-03 at 7.41.48 PM.png",
+    "Screenshot 2026-03-03 at 6.48.46 PM.png",
+    "Screenshot 2026-03-03 at 6.39.00 PM.png",
+    "Screenshot 2026-03-03 at 6.27.13 PM.png",
+    "Manifold pressure.md",
+    "Conceptual engine design.md",
+    "Screenshot 2026-03-03 at 5.54.22 PM.png",
+    "Screenshot 2026-03-03 at 5.46.48 PM.png",
+    "Screenshot 2026-03-03 at 5.31.20 PM.png",
+    "Screenshot 2026-03-03 at 4.42.42 PM.png",
     "Overview.md",
+    "Jet engine.md",
+    "Propulsion system options.md",
     "NASA's existing high-altitude aircraft.md",
     "McClellan.md",
-    "Jet engine.md",
     "Geo-engineering by Bingamann et al..md",
     "NASA's airframe/propulsion studies.md",
     "German Grob/DLR Strato 2C.md",
-    "Propulsion system options.md",
     "Smith.md",
     "Screenshot 2025-09-30 at 9.59.42 AM.png",
-    "Screenshot 2025-11-02 at 4.53.11 PM.png",
     "NASA's airframe",
     "German Grob",
-    "Screenshot 2025-09-30 at 10.19.51 AM.png",
-    "Screenshot 2025-09-30 at 10.12.28 AM.png",
-    "Screenshot 2025-09-30 at 10.03.59 AM.png",
     "here.md"
   ]
 }
