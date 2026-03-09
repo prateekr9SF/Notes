@@ -31,10 +31,11 @@ Explicitly simulate plume transport by integrating a high-resolution CFD model t
 
 ### Hypothesis development
 
-Dispersion techniques design: We will study plume dynamics for different dispersion techniques (nozzle, propelloer, etc) evaluating their impact on downstream aerosol evolution. This analysis will inform the design of dispersion techniue and improve the overall efficacy of SAI. 
+Dispersion techniques design: We will study plume dynamics for different dispersion techniques (nozzle, propeller, etc) evaluating their impact on downstream aerosol evolution. This analysis will inform the design of dispersion technique and improve the overall efficacy of SAI. 
 
 Several experimental groups have realized that testing aerosol formation in an aircraft plume is important. Out model can help guide choices about what an experiment could measure to constrain precess uncertainties. 
 
+## Literature review
 
 [[Aircraft Vortices in Stably Stratified and Weakly Turbulent Atmospheres Simulation and Modeling Visscher et al]]
 
