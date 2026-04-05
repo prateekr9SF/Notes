@@ -25,7 +25,7 @@ A relaistic representation of scuh a problem is a major challenge for various re
 
 The vortices evolving in the atmosphere are at a Reynolds number $Re_{\Gamma} = \Gamma_{0}/\nu \approx 10^7$ , where $\nu$ is the kinematic viscosity. In that regime the viscous effects are completely negligible, except at very small scales. The numerical simulation of such a flow has to properly capture a broad range of turbulence scales:
 
-	The vortex long-wavelength instability is roughly 8b0,, structures created by stratification effects have medium to short wavelengths from b0 to 0.1b0, and the core radius of the vortex is roughly 0.03-0.05 b0. 
+	The vortex long-wavelength instability is roughly 8b0, structures created by stratification effects have medium to short wavelengths from b0 to 0.1b0, and the core radius of the vortex is roughly 0.03-0.05 b0. 
 
 The numeircal method used should be kinetic energy preserving an transport vortical structures with limited dispersion errors. The subgrid-scale model also has to presenrve the large-sto-medium scale dynamics; otherwise, the model would dissipate too quickly the most relevant vortical structures. 
 
@@ -33,7 +33,7 @@ The main influence of the stratification on the wake vortex behavior was first d
 
 The wake vortex system is essentially contained in a Rankine-like oval, which is a closed contour in the 2-D stream function containing the vortex cores. At early stages of the flow, the vortex circulation and separation are essentially constant. 
 
-The stratification of the atmosphere tends to reduce the sink volocity due to the buoyancy leainf to a rebound phenomenon. This behavior is well represented using [[Saffaman's Model]]
+The stratification of the atmosphere tends to reduce the sink velocity due to the buoyancy leading to a rebound phenomenon. This behavior is well represented using [[Saffaman's Model]]
 
 In the meantime, due to the horizontal temperature gradients created at the interface of the Rankine-like oval, baroclinic vorticity is generated around the vortices. 
 

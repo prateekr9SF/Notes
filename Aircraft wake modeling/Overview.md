@@ -40,5 +40,9 @@ Several experimental groups have realized that testing aerosol formation in an a
 [[Aircraft Vortices in Stably Stratified and Weakly Turbulent Atmospheres Simulation and Modeling Visscher et al]]
 
 
+[[Stratospheric Aircraft Exhaust Plumes with H2SO4 Enhancement]]
+
+
+
 
 

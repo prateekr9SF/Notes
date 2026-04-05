@@ -14,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "McClellan.md",
+                "file": "Aircraft Design and selection.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "McClellan"
+              "title": "Aircraft Design and selection"
             }
           },
           {
@@ -28,30 +28,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Conceptual engine design.md",
+                "file": "Rolls-Royce AE3007.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Conceptual engine design"
-            }
-          },
-          {
-            "id": "2242ee1a6f5bb481",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "NASA's airframe/propulsion studies.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "propulsion studies"
+              "title": "Rolls-Royce AE3007"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       },
       {
         "id": "e0bbf368bacec538",
@@ -125,7 +110,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 544.5
   },
   "right": {
     "id": "a92ce036e1b295ad",
@@ -216,8 +201,20 @@
       "bases:Create new base": false
     }
   },
-  "active": "5ea42405a169123d",
+  "active": "5d95d5d93cd0c507",
   "lastOpenFiles": [
+    "McClellan 2010.md",
+    "McClellan.md",
+    "Rolls-Royce AE3007.md",
+    "Screenshot 2026-04-01 at 1.06.16 PM.png",
+    "Aircraft Design and selection.md",
+    "Screenshot 2026-04-01 at 11.38.48 AM.png",
+    "Screenshot 2026-04-01 at 11.13.59 AM.png",
+    "Smith.md",
+    "Production of Sulfates Onboard an Aircraft- Implications for the Cost and Feasibility of Stratospheric Solar Geoengineering by Smith, Dykema and Keith.md",
+    "Screenshot 2026-03-30 at 9.08.05 PM.png",
+    "Overview.md",
+    "Conceptual engine design.md",
     "Screenshot 2026-03-03 at 8.05.19 PM.png",
     "Screenshot 2026-03-03 at 7.45.19 PM.png",
     "Screenshot 2026-03-03 at 7.41.48 PM.png",
@@ -225,21 +222,12 @@
     "Screenshot 2026-03-03 at 6.39.00 PM.png",
     "Screenshot 2026-03-03 at 6.27.13 PM.png",
     "Manifold pressure.md",
-    "Conceptual engine design.md",
-    "Screenshot 2026-03-03 at 5.54.22 PM.png",
-    "Screenshot 2026-03-03 at 5.46.48 PM.png",
-    "Screenshot 2026-03-03 at 5.31.20 PM.png",
-    "Screenshot 2026-03-03 at 4.42.42 PM.png",
-    "Overview.md",
     "Jet engine.md",
     "Propulsion system options.md",
     "NASA's existing high-altitude aircraft.md",
-    "McClellan.md",
     "Geo-engineering by Bingamann et al..md",
     "NASA's airframe/propulsion studies.md",
     "German Grob/DLR Strato 2C.md",
-    "Smith.md",
-    "Screenshot 2025-09-30 at 9.59.42 AM.png",
     "NASA's airframe",
     "German Grob",
     "here.md"
