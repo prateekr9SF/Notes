@@ -7,3 +7,11 @@ Refer to [[Local versus global stress constraint strategies in topology optimiza
 
 
 Refer to [[Stress]] calculations to overview.
+
+
+Refer to [[Non Linear FEA]]
+
+Refer to [[Aeroelastic coupling]]
+
+Refer to [[MDO architectures]]
+
