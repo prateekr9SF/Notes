@@ -1,6 +1,6 @@
-In the context of the AutoDIDACTS progam, generalizability refers to the ability or design principle to remain accurate and predictive across a wide range and previously unseen paramter space, rather than being confined to the specific conditions on which it was trained. 
+In the context of the AutoDIDACTS program, generalizability refers to the ability or design principle to remain accurate and predictive across a wide range and previously unseen parameter space, rather than being confined to the specific conditions on which it was trained. 
 
-Formally, one can think of the aerodynamics problem as a mapping between inputs and outputs: $$(geometry, Re, M, \alpha) \rightarrow (C_L C_D, C_M,...)$$,
+Formally, one can think of the aerodynamics problem as a mapping between inputs and outputs: $$(geometry(x_1, x_2, x_3,x_4), Re, M, \alpha, CG, MASS): \mathcal{H} \rightarrow (f_b,C_L C_D, C_M,...)$$,
 and generalizability requires that the learned mapping remains valid over large variations in these inputs. 
 
 The program explicitly emphasizes expansion over a broad domain, with performance expectations exceeding a $100x$ increase in parameter space coverage, relative to the training data set. Thus, generalizability is not merely statistical robustness, but rather the ability to capture the underlying structure of the governing physics. 
