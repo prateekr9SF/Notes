@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Data mapping.md",
+                "file": "Filter matrix on Sensitivities.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Data mapping"
+              "title": "Filter matrix on Sensitivities"
             }
           }
         ]
@@ -171,16 +171,21 @@
   },
   "active": "68194bb44ae4fe7f",
   "lastOpenFiles": [
-    "Communication.md",
-    "Aeroelastic coupling.md",
+    "Density filtering.md",
+    "Filter matrix on Sensitivities.md",
     "Overview.md",
+    "Filter matrix assembly.md",
+    "Filter matrix on Density.md",
+    "Aeroelastic coupling.md",
+    "Communication.md",
     "Data mapping.md",
-    "Screenshot From 2026-05-07 13-55-32.png",
-    "Stress.md",
     "Iterative solvers for interface fixed-point equations.md",
-    "Multidisciplianry Feasibility.md",
     "MDO architectures.md",
     "Local versus global stress constraint strategies in topology optimization- A comparative study.md",
+    "oscillatory.md",
+    "Screenshot From 2026-05-07 13-55-32.png",
+    "Stress.md",
+    "Multidisciplianry Feasibility.md",
     "Non Linear FEA.md",
     "tangent stiffness matrix.md"
   ]
