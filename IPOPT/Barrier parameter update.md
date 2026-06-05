@@ -1,4 +1,4 @@
-In primal-dual interior point methods such as IPOPT, the barrier parameter $\mu$ governs the relaxation of the complementarity conditions through the perturbed relation $s_iz_i = \mu_i$, and its update plays a central role in determining both convergence sped and robustness.
+In primal-dual interior point methods such as IPOPT, the barrier parameter $\mu$ governs the relaxation of the complementarity conditions through the perturbed relation $s_iz_i = \mu_i$, and its update plays a central role in determining both convergence speed and robustness.
 
 Several strategies have been proposed to update $\mu$, ranging from conservative monotone reductions to more aggressive adaptive schemes. 
 

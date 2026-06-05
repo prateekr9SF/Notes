@@ -42,7 +42,7 @@ Gaussian and Thin Plate Splines are most widely used. Both are global, but can b
 
 ## Additional note on RBF
 
-The fundamentla idea underlyingg RBF interpolation is that the transfered field is represented as a weighted sum of radially symmetric basis functions centered at source mesh points. Given a set of source nodes $\mathbf{x}_i$ , the interpolated quantity at an arbitrary target location $\mathbf{x}$ is expressed as $$s(x) \sum_{i = 1}^{N} \lambda_i \Phi (|| \mathbf{x} - \mathbf{x}_i) || ) $$
+The fundamental idea underlying RBF interpolation is that the transfered field is represented as a weighted sum of radially symmetric basis functions centered at source mesh points. Given a set of source nodes $\mathbf{x}_i$ , the interpolated quantity at an arbitrary target location $\mathbf{x}$ is expressed as $$s(x)= \sum_{i = 1}^{N} \lambda_i \Phi (|| \mathbf{x} - \mathbf{x}_i) || ) $$
 where $N$ is the number of nodes, $\lambda_i$ are the interpolation coefficients, $\Phi(r)$ is the radial basis function and $r = || \mathbf{x} - \mathbf{x_i}||$ denotes the Euclidean distance between the nodes. 
 
 The unknown coefficients are obtained by enforcing interpolation consistency at every source node. Specifically, the interpolated field evaluated at source node $\mathbf{x}_i$ must equal the known value $\mathbf{u}_i$ : $$ u_i = \sum_{j =1}^{N} \lambda_j \Phi(||{{\mathbf{x}_i - \mathbf{x}_j ||}})$$

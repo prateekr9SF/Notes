@@ -75,7 +75,7 @@ These performance advantages may be exploited to a limited extent, but due to th
 
 In order to illustrate how size and weight are increasing, the table above presents a weight breakdown for a triply turbocharged > 80k ft altitude power plant based on a Rotax engine core. This breakdown should be compared to an equivalent weight break-down for the single stage turbocharged Rotax engine that is designed for 15k ft. 
 
-[[NASA's airframe/propulsion studies]] indicate that for subsonic airframes using modern composite materials, the maximum altitude potential for subsonic flight will be limited by power-plant growth to about 90k ft. (see the no-fly zone below)
+[[Propulsion studies]] indicate that for subsonic airframes using modern composite materials, the maximum altitude potential for subsonic flight will be limited by power-plant growth to about 90k ft. (see the no-fly zone below)
 
 ![[Screenshot 2025-09-30 at 10.19.51 AM.png]]
 

@@ -1,34 +1,77 @@
 {
   "main": {
-    "id": "78ebacea9704247e",
+    "id": "b1bede7837adc27f",
     "type": "split",
     "children": [
       {
-        "id": "d9a5b63aef3d113b",
+        "id": "ecde3d08599a2aa9",
         "type": "tabs",
         "children": [
           {
-            "id": "b63f9598baf3ff0e",
+            "id": "5ad8b6c7a687dae8",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Emergence of macroscale principles in complex scale-invariant dynamical systems.md",
+                "file": "Wing box Design.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Emergence of macroscale principles in complex scale-invariant dynamical systems"
+              "title": "Wing box Design"
+            }
+          },
+          {
+            "id": "c67a92aec50f2f56",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Aeroelasticity of swept wing.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Aeroelasticity of swept wing"
+            }
+          },
+          {
+            "id": "7e6edaa96845de70",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Wing Design Loads.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Wing Design Loads"
+            }
+          },
+          {
+            "id": "3f86559892f892b1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Operational data.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Operational data"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       },
       {
-        "id": "259c06bd940e0f56",
+        "id": "e3a7307fb34a40d8",
         "type": "tabs",
         "children": [
           {
-            "id": "aafd31cc7e0b6c8b",
+            "id": "edf54e69288db719",
             "type": "leaf",
             "state": {
               "type": "graph",
@@ -43,15 +86,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "1c03808e77203daa",
+    "id": "fe298b6eaf7c93ed",
     "type": "split",
     "children": [
       {
-        "id": "95eebdac865ff651",
+        "id": "8e624c29210c28e5",
         "type": "tabs",
         "children": [
           {
-            "id": "8e5d3ffdd5f0807d",
+            "id": "70fc77fd93097b56",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -64,7 +107,7 @@
             }
           },
           {
-            "id": "ee269f44aa31df3f",
+            "id": "13f424c40514e024",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -81,7 +124,7 @@
             }
           },
           {
-            "id": "1281be1c743b6c5c",
+            "id": "34221f70399a20b6",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -97,20 +140,20 @@
     "width": 300
   },
   "right": {
-    "id": "0588d0ccfec81c4a",
+    "id": "7300b3e0d374812b",
     "type": "split",
     "children": [
       {
-        "id": "e82865ff2f5fddd2",
+        "id": "f4b099d5adb7eb67",
         "type": "tabs",
         "children": [
           {
-            "id": "40c81900da335f4c",
+            "id": "f5abb00086fbe30b",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Lock-in region.md",
+                "file": "Operational data.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -120,25 +163,25 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Lock-in region"
+              "title": "Backlinks for Operational data"
             }
           },
           {
-            "id": "cceb32b01965b455",
+            "id": "08554f43a8154dc1",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Lock-in region.md",
+                "file": "Operational data.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Lock-in region"
+              "title": "Outgoing links from Operational data"
             }
           },
           {
-            "id": "14b9c21f1674300d",
+            "id": "a2ec8181d4b3c2af",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -153,7 +196,7 @@
             }
           },
           {
-            "id": "60da5d7169485b02",
+            "id": "fa6835faa6509253",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -167,18 +210,18 @@
             }
           },
           {
-            "id": "80b7af5fca769fd8",
+            "id": "94f97ddec9ec07fa",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "Lock-in region.md",
+                "file": "Operational data.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Lock-in region"
+              "title": "Outline of Operational data"
             }
           }
         ]
@@ -199,16 +242,27 @@
       "bases:Create new base": false
     }
   },
-  "active": "b63f9598baf3ff0e",
+  "active": "3f86559892f892b1",
   "lastOpenFiles": [
-    "Lock-in region.md",
-    "Surrogate.md",
-    "Generalizability.md",
-    "lock-in.md",
-    "DARPA AUTODIDACTS BAA.md",
-    "Dynamic Interactions.md",
-    "Lock- region.md",
-    "A review of recent developments in the understanding of transonic shock buffet.md",
-    "Emergence of macroscale principles in complex scale-invariant dynamical systems.md"
+    "Screenshot 2026-06-04 at 4.44.40 PM.png",
+    "Wing Design Loads.md",
+    "Operational data.md",
+    "Aeroelasticity of swept wing.md",
+    "Screenshot 2026-06-04 at 3.57.36 PM.png",
+    "Screenshot 2026-06-04 at 3.56.27 PM.png",
+    "Screenshot 2026-06-04 at 3.48.56 PM.png",
+    "Screenshot 2026-06-04 at 3.47.43 PM.png",
+    "Wing box Design.md",
+    "Wing box structure.md",
+    "Wing covers.md",
+    "Spars.md",
+    "Ribs and Bulkheads.md",
+    "Screenshot 2026-06-04 at 3.40.36 PM.png",
+    "Screenshot 2026-06-04 at 3.40.17 PM.png",
+    "Screenshot 2026-06-04 at 3.28.58 PM.png",
+    "Screenshot 2026-06-04 at 2.28.31 PM.png",
+    "Screenshot 2026-06-04 at 2.27.40 PM.png",
+    "Root structure.md",
+    "Screenshot 2026-06-04 at 2.18.51 PM.png"
   ]
 }

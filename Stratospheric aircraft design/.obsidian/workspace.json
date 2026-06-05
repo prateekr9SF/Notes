@@ -4,56 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "066f81c4b7ffab57",
-        "type": "tabs",
-        "dimension": 58.82352941176471,
-        "children": [
-          {
-            "id": "5d95d5d93cd0c507",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Thrust Lapse.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Thrust Lapse"
-            }
-          },
-          {
-            "id": "5ea42405a169123d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Rolls-Royce AE3007.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Rolls-Royce AE3007"
-            }
-          }
-        ]
-      },
-      {
         "id": "e0bbf368bacec538",
         "type": "tabs",
-        "dimension": 41.17647058823529,
         "children": [
           {
             "id": "a09afbe800c53046",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "Untitled.base",
-                "viewName": "Table"
+                "file": "Overview.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-table",
-              "title": "Untitled"
+              "icon": "lucide-file",
+              "title": "Overview"
             }
           }
         ]
@@ -113,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 294.5
+    "width": 268.5
   },
   "right": {
     "id": "a92ce036e1b295ad",
@@ -129,6 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Propulsion system options.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -138,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for Propulsion system options"
             }
           },
           {
@@ -205,36 +171,36 @@
   },
   "active": "a09afbe800c53046",
   "lastOpenFiles": [
+    "NASA's airframe/Propulsion studies.md",
+    "Screenshot 2026-05-17 at 4.28.02 PM.png",
+    "Screenshot 2026-05-17 at 4.25.28 PM.png",
+    "Screenshot 2026-05-17 at 4.20.24 PM.png",
+    "Screenshot 2026-05-17 at 3.30.48 PM.png",
+    "Screenshot 2026-05-17 at 1.44.22 PM.png",
+    "Screenshot 2026-05-17 at 1.38.22 PM.png",
+    "Jet engine.md",
+    "Propulsion system options.md",
+    "Thrust Lapse.md",
+    "NASA's existing high-altitude aircraft.md",
+    "German Grob/DLR Strato 2C.md",
+    "Rolls-Royce AE3007.md",
+    "Aircraft Design and selection.md",
     "Untitled.md",
     "Untitled.base",
-    "Thrust Lapse.md",
-    "Aircraft Design and selection.md",
-    "McClellan 2010.md",
-    "Analysis of Existing Aircraft and Results.md",
-    "Concept of Operations.md",
-    "Production of Sulfates Onboard an Aircraft- Implications for the Cost and Feasibility of Stratospheric Solar Geoengineering by Smith, Dykema and Keith.md",
-    "Overview.md",
     "Screenshot From 2026-04-06 19-59-11.png",
     "Screenshot From 2026-04-06 19-57-15.png",
     "Screenshot From 2026-04-06 19-55-42.png",
+    "Concept of Operations.md",
+    "Analysis of Existing Aircraft and Results.md",
+    "McClellan 2010.md",
     "McClellan.md",
-    "Rolls-Royce AE3007.md",
     "Screenshot 2026-04-01 at 1.06.16 PM.png",
-    "Screenshot 2026-04-01 at 11.38.48 AM.png",
-    "Screenshot 2026-04-01 at 11.13.59 AM.png",
     "Smith.md",
-    "Screenshot 2026-03-30 at 9.08.05 PM.png",
+    "Production of Sulfates Onboard an Aircraft- Implications for the Cost and Feasibility of Stratospheric Solar Geoengineering by Smith, Dykema and Keith.md",
+    "Overview.md",
     "Conceptual engine design.md",
-    "Screenshot 2026-03-03 at 8.05.19 PM.png",
-    "Screenshot 2026-03-03 at 7.45.19 PM.png",
-    "Screenshot 2026-03-03 at 7.41.48 PM.png",
     "Manifold pressure.md",
-    "Jet engine.md",
-    "Propulsion system options.md",
-    "NASA's existing high-altitude aircraft.md",
     "Geo-engineering by Bingamann et al..md",
-    "NASA's airframe/propulsion studies.md",
-    "German Grob/DLR Strato 2C.md",
     "NASA's airframe",
     "German Grob",
     "here.md"
