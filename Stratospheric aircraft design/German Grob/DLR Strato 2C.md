@@ -44,17 +44,17 @@ Therefore, the minimization of fuel consumption and weight was not the primary t
 
 The power of the Teledyne Continental TSIOL-550-A liquid cooled piston engine was improved by 15% and the maximum speed was increased from 2700 rpm to 3100 rpm. 
 
-For the MAC, a Single Engine Emergency Rating of 320 kW at 2700 rpm is desired and an optimization of the engine for the increased speed to reduce fuel consumption and allow lean operation at Max. Cruise Power will be carried out. Furthermore, the capacity of the oil sump will be increased from 12 to 20 liters for long Endurance mission (see Ref.1 )
+For the MAC, a Single Engine Emergency Rating of 320 kW at 2700 rpm is desired and an optimization of the engine for the increased speed to reduce fuel consumption and allow lean operation at Max. Cruise Power will be carried out. Furthermore, the capacity of the oil pump will be increased from 12 to 20 liters for long Endurance mission (see Ref.1 )
 
 ### Drive System
 
-The propeller gearbox is driven through a 250 mm long drive shaft, two elastomer couplings and a centrifugal clutch. The clutch was developed by GROB to reduce the risk of too high-torsional vibrationa during starting the engine. 
+The propeller gearbox is driven through a 250 mm long drive shaft, two elastomer couplings and a centrifugal clutch. The clutch was developed by GROB to reduce the risk of too high-torsional vibrations during starting the engine. 
 
-### Propelloer and Gearbox
+### Propellor and Gearbox
 
-The the POC, a low risk propeller was developed with a conventional aluminium hub and five blades made of a wooden spar combined with a composite shell. The blade pitch is controlled hydraulically and a pitch stop in case of. hydrualic pressure loss is integrated. 
+The the POC, a low risk propeller was developed with a conventional aluminum hub and five blades made of a wooden spar combined with a composite shell. The blade pitch is controlled hydraulically and a pitch stop in case of hydraulic pressure loss is integrated. 
 
-The 6 m diameter propeller was tested by the manufacturer MT-Propeller in a wind tunner in Moscow and with the engine duing the ground test at GROB at different speeds and crosswind conditions. 
+The 6 m diameter propeller was tested by the manufacturer MT-Propeller in a wind tunnel in Moscow and with the engine during the ground test at GROB at different speeds and crosswind conditions. 
 
 For the MAC new all-composite blades with reduced blades stiffness will be developed to reduce weight and decrease the propeller shaft bending load under cross wind conditions. 
 

@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "ca6728bf077677a1",
+        "id": "49d99a6067c79a0f",
         "type": "tabs",
         "children": [
           {
-            "id": "9fc07514ba7d5719",
+            "id": "b80bcc4b6a19f255",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -19,22 +19,6 @@
               },
               "icon": "lucide-file",
               "title": "Sparse linear algebra techniques"
-            }
-          }
-        ]
-      },
-      {
-        "id": "49d99a6067c79a0f",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "b80bcc4b6a19f255",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
             }
           }
         ]
@@ -198,9 +182,9 @@
   },
   "active": "b80bcc4b6a19f255",
   "lastOpenFiles": [
-    "Sparse linear algebra techniques.md",
     "Interior Point Optimizer.md",
+    "Barrier parameter update.md",
     "Globalization.md",
-    "Barrier parameter update.md"
+    "Sparse linear algebra techniques.md"
   ]
 }

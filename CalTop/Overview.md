@@ -15,3 +15,10 @@ Refer to [[Aeroelastic coupling]]
 
 Refer to [[MDO architectures]]
 
+Refer to [[Aeroelastic tailoring]]
+
+Refer to [[UCRM9]]
+
+
+
+

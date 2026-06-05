@@ -1,4 +1,4 @@
-In IPOPT, the solution of the linear system arising from the Newton linearization of the perturbed KKT conditions constitutes the dominant computational cost. This system takes the symmetric indefinite saddle-point form $$
+To oversome thIn IPOPT, the solution of the linear system arising from the Newton linearization of the perturbed KKT conditions constitutes the dominant computational cost. This system takes the symmetric indefinite saddle-point form $$
 \begin{bmatrix}
 \nabla^2 \mathcal{L}(x,\lambda) + \Sigma & A^T \\
 A & -D
@@ -17,7 +17,7 @@ $$
 
 where $\nabla^2 \mathcal{L}(x, \lambda)$ is the Hessian of the Lagrangian, $A = \nabla g(x)$ is the constraint Jacobian, and $\sum,D$ are diagonal matrices arising from barrier terms and bound constraints. Due to the large-scale sparse, and indefinite nature of this system, IPOPT relies on robust sparse solvers such as Intel MKL PARDISO. 
 
-PARDISO is a high-performance sparse direct solver based on a super nodal factorization approach, which efficiently exploits sparsity patterns and modern memory hierarchies. For symmetric indefinite systems such as the KT matrix, PARDISO performs a factorization of the form $$PAP^T = LDL^T$$ where $P$ is the permutation matrix obtained from a fill-reducing reordering (e.g METIS), $L$ is a lower triangular matrix, and $D$ is a block diagonal matrix containing $1 \times 1$ and $2 \times 2$ pivot blocks to handle indefiniteness. The use of symmetric weighted matchings and reordering strategies improves both numerical stability and sparsity patters during factorization.
+PARDISO is a high-performance sparse direct solver based on a super nodal factorization approach, which efficiently exploits sparsity patterns and modern memory hierarchies. For symmetric indefinite systems such as the KKT matrix, PARDISO performs a factorization of the form $$PAP^T = LDL^T$$ where $P$ is the permutation matrix obtained from a fill-reducing reordering (e.g METIS), $L$ is a lower triangular matrix, and $D$ is a block diagonal matrix containing $1 \times 1$ and $2 \times 2$ pivot blocks to handle indefiniteness. The use of symmetric weighted matchings and reordering strategies improves both numerical stability and sparsity patters during factorization.
 
 A key strength of PARDIO is its multithreaded parallelism and cache-efficient supernode structure, which allows it to achieve high performance on shared-memory architectures. The factorization phase (symbolic + numerical) is followed by a forward and backward substitution steps to compute the Newton direction $(\Delta x, \Delta \lambda)$. In the context of IPOPT, repeated solves with similar sparsity pattern allow reuse of symbolic factorizations, significantly reducing computational cost across iterations. 
 

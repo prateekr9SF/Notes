@@ -11,10 +11,14 @@
             "id": "a09afbe800c53046",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Overview.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Overview"
             }
           }
         ]
@@ -74,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 544.5
+    "width": 268.5
   },
   "right": {
     "id": "a92ce036e1b295ad",
@@ -167,11 +171,22 @@
   },
   "active": "a09afbe800c53046",
   "lastOpenFiles": [
+    "NASA's airframe/Propulsion studies.md",
+    "Screenshot 2026-05-17 at 4.28.02 PM.png",
+    "Screenshot 2026-05-17 at 4.25.28 PM.png",
+    "Screenshot 2026-05-17 at 4.20.24 PM.png",
+    "Screenshot 2026-05-17 at 3.30.48 PM.png",
+    "Screenshot 2026-05-17 at 1.44.22 PM.png",
+    "Screenshot 2026-05-17 at 1.38.22 PM.png",
+    "Jet engine.md",
+    "Propulsion system options.md",
+    "Thrust Lapse.md",
+    "NASA's existing high-altitude aircraft.md",
+    "German Grob/DLR Strato 2C.md",
     "Rolls-Royce AE3007.md",
     "Aircraft Design and selection.md",
     "Untitled.md",
     "Untitled.base",
-    "Thrust Lapse.md",
     "Screenshot From 2026-04-06 19-59-11.png",
     "Screenshot From 2026-04-06 19-57-15.png",
     "Screenshot From 2026-04-06 19-55-42.png",
@@ -180,23 +195,12 @@
     "McClellan 2010.md",
     "McClellan.md",
     "Screenshot 2026-04-01 at 1.06.16 PM.png",
-    "Screenshot 2026-04-01 at 11.38.48 AM.png",
-    "Screenshot 2026-04-01 at 11.13.59 AM.png",
     "Smith.md",
     "Production of Sulfates Onboard an Aircraft- Implications for the Cost and Feasibility of Stratospheric Solar Geoengineering by Smith, Dykema and Keith.md",
-    "Screenshot 2026-03-30 at 9.08.05 PM.png",
     "Overview.md",
     "Conceptual engine design.md",
-    "Screenshot 2026-03-03 at 8.05.19 PM.png",
-    "Screenshot 2026-03-03 at 7.45.19 PM.png",
-    "Screenshot 2026-03-03 at 7.41.48 PM.png",
     "Manifold pressure.md",
-    "Jet engine.md",
-    "Propulsion system options.md",
-    "NASA's existing high-altitude aircraft.md",
     "Geo-engineering by Bingamann et al..md",
-    "NASA's airframe/propulsion studies.md",
-    "German Grob/DLR Strato 2C.md",
     "NASA's airframe",
     "German Grob",
     "here.md"
