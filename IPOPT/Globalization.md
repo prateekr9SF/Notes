@@ -6,7 +6,7 @@ The primary globalization technique used in IPOPT is the filter line-search meth
 
 The filter method replaces the traditional merit function approach by maintaining a set (the filter) of pairs ($\theta$, $f$), where $$\theta(x) = || g(x) - s || $$
 
-measures the constraint violation and $f(x)$ is the objective function. A trial step $x_{k+1} = x_k + \alpha \delta x$$ is accepted if it provides sufficient improvement in either feasibility or optimality, i.e, it is not dominated by any entry in the filter: $$\theta(x_{k+1}) < (1- \gamma_{\theta})\theta(x_k)$$
+measures the constraint violation and $f(x)$ is the objective function. A trial step $x_{k+1} = x_k + \alpha \delta x$ is accepted if it provides sufficient improvement in either feasibility or optimality, i.e, it is not dominated by any entry in the filter: $$\theta(x_{k+1}) < (1- \gamma_{\theta})\theta(x_k)$$
 where $\gamma_{\theta} \in (0,1)$ is a small constant. This approach avoids the need to combine objective and constraint violation into a single scalar function, thereby improving robustness for highly nonlinear problems where such trade-offs are difficult to tune. 
 
 To ensure stability of the interior point iterates, IPOPT also enforces fraction-to-the-boundary rules on the step size $\alpha$, which guarantee that slack variables and dual variables and dual variables remain strictly positive: $$s_{k+1} = s_k + \alpha \Delta s > 0$$
