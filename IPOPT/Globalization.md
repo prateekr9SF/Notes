@@ -30,7 +30,8 @@ $$
 
 where $S=diag(s),Z=diag(z)$, and $e$ is the vector of ones. The KKT error is then defined as a norm of the residual, typically $$ ||R|| = || \nabla f(x) + \nabla g(x)^T \lambda - z|| + ||g(x) - s|| + || SZe - \mu e||$$
 In KKT-error-based globalization, a trial step $(x_{k+1}, s_{k+1}, \lambda_{k+1}, z_{k+1})$ is accepted if it produces sufficient reduction in this residual norm: $$ ||R_{k+1}|| \leq (1- \eta) ||R_k||$$
-for some $\eta \in(0,1)$. This ensures that each accepted iterate makes meaningful progress toward satisfying the full set of optimality conditions, rather than prioritizing feasibility or optimality in isolation. 
+for some $\eta \in(0,1)$. This ensures that each accepted iterate makes meaningful progress toward satisfying the full set of optimality conditions, rather than prioritizing feasibility or optimality in isolation.  For more details, read [[Free mode]]
+
 
 This approach is particularly useful in conjunction with adaptive barrier parameter strategies, where the reduction of $\mu$ is tied to the progress in the KKT residual. For example, IPOPT may allow more aggressive decreases in $\mu$ when the KKT error is rapidly decreasing, and enforce more conservative updates when progress stagnates. Compared to filter methods, KKT-error-based globalization provides a more unified and theoretically consistent measure of convergence, especially near the solution where the KKT system accurately characterizes optimality. 
 
