@@ -15,6 +15,8 @@ Refer to [[Aeroelastic coupling]]
 
 Refer to [[MDO architectures]]
 
+
+Refer to [[Density filtering]]
 Refer to [[Aeroelastic tailoring]]
 
 Refer to [[UCRM9]]
