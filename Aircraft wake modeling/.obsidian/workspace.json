@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Overview.md",
+                "file": "Two-Equation Turbulence Models.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Overview"
+              "title": "Two-Equation Turbulence Models"
             }
           }
         ]
@@ -185,6 +185,18 @@
   },
   "active": "c1408a251b1c6892",
   "lastOpenFiles": [
+    "General Properties of Turbulence.md",
+    "Turbulence Intensity.md",
+    "Wilcox notes.md",
+    "Two-Equation Turbulence Models.md",
+    "K-Omega.md",
+    "Screenshot 2026-07-01 at 6.42.08 PM.png",
+    "Turbulent flow fundamentals.md",
+    "Turbulence modeling.md",
+    "Near wall treatments.md",
+    "Injection altitude, ambient conditions, aircraft information and plume dilution.md",
+    "Aircraft Vortices in Stably Stratified and Weakly Turbulent Atmospheres Simulation and Modeling Visscher et al.md",
+    "Overview.md",
     "The vortex wake by Doug McClean.md",
     "Screenshot 2026-05-30 at 3.45.42 PM.png",
     "Screenshot 2026-05-30 at 3.38.21 PM.png",
@@ -193,24 +205,15 @@
     "Screenshot 2026-05-30 at 2.32.29 PM.png",
     "Screenshot 2026-05-30 at 2.28.00 PM.png",
     "Screenshot 2026-05-30 at 2.04.55 PM.png",
-    "Overview.md",
     "Plume Kinetic Nucleation and Particle Microphysics Model.md",
     "The effects of Aircraft Wake Dynamics on Contrail Development by Lewellen and Lewellen.md",
     "Stratospheric Aircraft Exhaust Plumes with H2SO4 Enhancement.md",
     "Stratification.md",
     "Screenshot 2026-05-30 at 11.37.58 AM.png",
     "Screenshot 2026-05-30 at 11.37.37 AM.png",
-    "Screenshot 2026-05-30 at 11.10.13 AM.png",
     "Aerosols.md",
-    "Aircraft Vortices in Stably Stratified and Weakly Turbulent Atmospheres Simulation and Modeling Visscher et al.md",
-    "Near wall treatments.md",
-    "K-Omega.md",
-    "Turbulent flow fundamentals.md",
-    "Two-Equation Turbulence Models.md",
-    "Turbulence modeling.md",
     "K-Epsilon.md",
     "Results.md",
-    "Injection altitude, ambient conditions, aircraft information and plume dilution.md",
     "stratification.md"
   ]
 }

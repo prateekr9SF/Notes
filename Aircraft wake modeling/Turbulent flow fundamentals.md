@@ -11,6 +11,8 @@ The turbulent kinetic energy $k$ determines the isotropic part of the Reynolds s
 Consequently $k$ is a quantity of considerable importance. 
 
 
+For a more detailed discussion on fundamental turbulent flow quantities, refer to [[Wilcox notes]]
+
 
 
 

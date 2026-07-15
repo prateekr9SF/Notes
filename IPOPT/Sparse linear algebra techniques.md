@@ -38,12 +38,12 @@ where $S = diag(s)$ and $Z = diag(z)$. As $mu \rightarrow 0$, some components sa
 	
 This leads to a system in which the diagonal matrices $S$ and $Z$ contain entries spanning many orders of magnitude, causing severe scaling disparities. 
 
-When this system is reduced to the augmented KKT form solved in IPOPT $$\[
+When this system is reduced to the augmented KKT form solved in IPOPT $$
 \begin{bmatrix}
 \nabla^2 \mathcal{L}(x,\lambda) + \Sigma & A^T \\
 A & -D
 \end{bmatrix}
-\]$$
+$$
 the matrices $\sum$ and $D$ arise from the elimination of $\Delta s$ and $\Delta z$, and typically involve terms of the form $\sum \sim ZS^{-1}$ and $D \sim S Z^{-1}$.  As a result, if $s_i \rightarrow 0$, then $Z_i/s_i \rightarrow \infty$ and if $z_i \rightarrow 0$, then $S_i/z_i \rightarrow \infty$. 
 
 Thus, the diagonal entries of $\sum$ and $D$ can become arbitrarily large, leading to a KKT matrix with widley varying magnitides across its entries. This produces a high condition number, making the system increasingly difficult to solve accurately using finite-precision arithemetic. 
