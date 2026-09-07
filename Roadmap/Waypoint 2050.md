@@ -29,6 +29,9 @@ Under the [[Waypoint 2050]] road map, the following cost buckets exist:
 11. Research on understanding the impact of non-$CO_2$ aviation emissions. 
 
 
+
+A second edition for the Waypoint 2050 report is summarized in [[Waypoint 2050 V2]]
+
 [[Aircraft Technology]]
 
 [[Aircraft operations]]

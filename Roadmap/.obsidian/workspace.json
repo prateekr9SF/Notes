@@ -11,10 +11,14 @@
             "id": "362ef33d82bf8862",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Aircraft technology V2.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Aircraft technology V2"
             }
           }
         ]
@@ -37,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -74,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 294.17578125
   },
   "right": {
     "id": "235eaf3b691bd4f3",
@@ -167,23 +173,25 @@
   },
   "active": "362ef33d82bf8862",
   "lastOpenFiles": [
-    "Data-Driven Analysis of Global Cruise Fuel Inefficiency.md",
-    "Feasibility Analysis and Fuel Burn Benefits of Relaxing Constraints in High Altitude Cruise.md",
-    "Travnik.md",
-    "Aircraft operations.md",
-    "Advanced air Vehicles program.md",
-    "Aircraft Technology.md",
-    "NASA Aeronautics-Vision and Outlook 2025.md",
-    "IATA Aircraft Technology Roadmap.md",
-    "FAA Airtraffic revamp.md",
-    "Screenshot 2026-02-09 at 10.44.20 AM.png",
+    "Waypoint 2050 V2.md",
+    "Aircraft technology V2.md",
     "Waypoint 2050.md",
+    "Aircraft Technology.md",
+    "Travnik.md",
     "Travel Impact Model.md",
-    "Google Travel Impact Model",
     "Screenshot 2025-10-28 at 10.57.02 AM.png",
     "Screenshot 2025-10-27 at 11.29.22 PM.png",
     "Screenshot 2025-10-19 at 8.42.43 PM.png",
     "Screenshot 2025-10-19 at 7.14.53 PM.png",
-    "Screenshot 2025-10-19 at 6.54.31 PM.png"
+    "Screenshot 2025-10-19 at 6.54.31 PM.png",
+    "NASA Aeronautics-Vision and Outlook 2025.md",
+    "IATA Aircraft Technology Roadmap.md",
+    "Feasibility Analysis and Fuel Burn Benefits of Relaxing Constraints in High Altitude Cruise.md",
+    "FAA Airtraffic revamp.md",
+    "Data-Driven Analysis of Global Cruise Fuel Inefficiency.md",
+    "Aircraft operations.md",
+    "Advanced air Vehicles program.md",
+    "Screenshot 2026-02-09 at 10.44.20 AM.png",
+    "Google Travel Impact Model"
   ]
 }
