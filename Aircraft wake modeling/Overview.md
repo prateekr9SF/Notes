@@ -39,12 +39,19 @@ Several experimental groups have realized that testing aerosol formation in an a
 
 [[Aircraft Vortices in Stably Stratified and Weakly Turbulent Atmospheres Simulation and Modeling Visscher et al]]
 
-## Literature review for wake dynamics
+## Literature review for wake dynamics and aerosol dispersion
 
 [[The effects of Aircraft Wake Dynamics on Contrail Development by Lewellen and Lewellen]]
 
 
-[[Stratospheric Aircraft Exhaust Plumes with H2SO4 Enhancement]]
+[[Stratospheric Aircraft Exhaust Plumes with H2SO4 Enhancement by Fangqun Yu et al.]]
+
+[[Efficient formation of stratospheric aerosol for climate engineering by emission of condensible vapor from aircraft by Pierce et al.]]
+
+
+[[Early growth dynamical implications for the steerability of stratospheric solar radiation management via sulfur aerosol articles by Benduhn et al.]]
+
+
 
 
 ### Literature review for turbulence modeling

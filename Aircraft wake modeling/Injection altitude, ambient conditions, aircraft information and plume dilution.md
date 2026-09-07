@@ -1,4 +1,4 @@
-The present study focuses on the aircraft injection of $H_2SO_4$ at an altitude of 20 km which has been simulated by many global model studies. Typical ambinet conditions corresponding to this altitude in the tropics are assumed: pressure = 55 mb, T = 217 K, RH = 0.6\%, and ionization rate = 12.5 ion-pairs $cm^{-3}$ $s^{-1}$. 
+The present study focuses on the aircraft injection of $H_2SO_4$ at an altitude of 20 km which has been simulated by many global model studies. Typical ambient conditions corresponding to this altitude in the tropics are assumed: pressure = 55 mb, T = 217 K, RH = 0.6\%, and ionization rate = 12.5 ion-pairs $cm^{-3}$ $s^{-1}$. 
 
 The background (relative to freshly injected plume) aerosol is assumed to have a log-normal size distribution with a median diameters of 500 nm and a geometric standard deviation of 1.6 and the total surface area of ambient backgroud aerosol is assumed to be 10 $\mu m^2/ cm^3$, corresponding to a potential stratosphere with an enhanced stratospheric aerosol layer due to ongong SAI. 
 
