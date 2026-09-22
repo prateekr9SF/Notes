@@ -62,9 +62,23 @@
               "icon": "lucide-file",
               "title": "Operational data"
             }
+          },
+          {
+            "id": "ef0269fba415cd76",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Geometrically Nonlinear High-Fidelity Aerostructrual Optimization for Highly Flexible Wings.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Geometrically Nonlinear High-Fidelity Aerostructrual Optimization for Highly Flexible Wings"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       },
       {
         "id": "e3a7307fb34a40d8",
@@ -100,7 +114,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -242,11 +258,20 @@
       "bases:Create new base": false
     }
   },
-  "active": "3f86559892f892b1",
+  "active": "ef0269fba415cd76",
   "lastOpenFiles": [
+    "Concurrent Aerostructrual Topology Optimization of a Wing Box.md",
+    "Geometrically Nonlinear High-Fidelity Aerostructrual Optimization for Highly Flexible Wings.md",
+    "Designing High Aspect Ratio Wings- A review of Concepts and  Approaches.md",
+    "Aerostructural Topology Optimization using High Fidelity Modeling.md",
+    "High aspect ratio wing design.md",
+    "Aerostructrual Level Set Topology Optimization for a Common Research Model Wing.md",
+    "High Aspect Ratio Wing Design-Optimal Aerostructrual Tradeoffs for the Next Generation of Materials.md",
+    "Multipoint High-Fidelity Aerostructrual Optimization of a Transport Aircraft Configuration.md",
+    "Benchmark Aerostructrual Models for the Study of Transonic Aircraft Wings.md",
+    "Operational data.md",
     "Screenshot 2026-06-04 at 4.44.40 PM.png",
     "Wing Design Loads.md",
-    "Operational data.md",
     "Aeroelasticity of swept wing.md",
     "Screenshot 2026-06-04 at 3.57.36 PM.png",
     "Screenshot 2026-06-04 at 3.56.27 PM.png",
@@ -262,7 +287,6 @@
     "Screenshot 2026-06-04 at 3.28.58 PM.png",
     "Screenshot 2026-06-04 at 2.28.31 PM.png",
     "Screenshot 2026-06-04 at 2.27.40 PM.png",
-    "Root structure.md",
-    "Screenshot 2026-06-04 at 2.18.51 PM.png"
+    "Root structure.md"
   ]
 }
