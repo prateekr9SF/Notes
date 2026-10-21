@@ -29,3 +29,14 @@
 [[Topology  optimization benchmark Problems for Assessing the performance of Optimization algorithms]]
 
 
+## Stress constraints
+
+[[Local versus global stress constraint strategies in topology optimization- A comparative study]]
+
+[[New Developments in Handling Stress Constraints in Optimal Material Distributions]]
+
+[[Stress Constrained Topology Optimization]]
+
+[[Stress-Constrained Topology Optimization Considering Uniform Manufacturing Uncertainties]]
+
+

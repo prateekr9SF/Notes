@@ -11,10 +11,14 @@
             "id": "e9f10da2e7b8031a",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Stress-Constrained Topology Optimization Considering Uniform Manufacturing Uncertainties.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Stress-Constrained Topology Optimization Considering Uniform Manufacturing Uncertainties"
             }
           }
         ]
@@ -183,9 +187,13 @@
   },
   "active": "e9f10da2e7b8031a",
   "lastOpenFiles": [
+    "Literature review.md",
+    "Stress-Constrained Topology Optimization Considering Uniform Manufacturing Uncertainties.md",
+    "Stress Constrained Topology Optimization.md",
+    "New Developments in Handling Stress Constraints in Optimal Material Distributions.md",
+    "Local versus global stress constraint strategies in topology optimization- A comparative study.md",
     "Primal-Dual Newton-Type Interior-Point Method for Topology Optimization.md",
     "Accelerating Large-scale Topology Optimization State-of-the-Art and Challenges.md",
-    "Literature review.md",
     "On benchmarking and good scientific practise in topology optimization.md",
     "Topology  optimization benchmark Problems for Assessing the performance of Optimization algorithms.md",
     "Interior point multigrid methods for topology optimization.md",
