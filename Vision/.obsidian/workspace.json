@@ -13,28 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Morphogenesis.md",
+                "file": "Advanced Air Mobility.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Morphogenesis"
-            }
-          }
-        ]
-      },
-      {
-        "id": "c87d305bc9dd2b36",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "7fc93680ea63b021",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "title": "Advanced Air Mobility"
             }
           }
         ]
@@ -115,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Morphogenesis.md",
+                "file": "Advanced Air Mobility.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -134,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Morphogenesis.md",
+                "file": "Advanced Air Mobility.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -177,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Morphogenesis.md",
+                "file": "Advanced Air Mobility.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -207,10 +191,18 @@
   "active": "cb0cb5c5d124e26d",
   "lastOpenFiles": [
     "Dassault Systems perspective.md",
-    "Morphogenesis.md",
-    "Trabecular bone.md",
-    "Trabecular structures and topology optimization.md",
+    "Thrust area GD and TO.md",
+    "Novel commercial aircraft design.md",
+    "Advanced Air Mobility.md",
     "Generative Structures.md",
-    "NASA Turns to AI to Design Mission Hardware.md"
+    "Getlo.AI's perspective.md",
+    "Morphogenesis.md",
+    "NASA Turns to AI to Design Mission Hardware.md",
+    "Sigmund's TO AI review.md",
+    "Advance air mobility.md",
+    "Advance air mobility 1.md",
+    "Advance air mobility 2.md",
+    "Trabecular structures and topology optimization.md",
+    "Trabecular bone.md"
   ]
 }

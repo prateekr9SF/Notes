@@ -1,7 +1,6 @@
 
 ## Note: The text is verbatim from Wikipedia
 
-
 Generative design is an iterative design process that uses software to generate outputs that fulfill a set of constraints iteratively adjusted by a designer. Whether a hum, test program, or AI, the designer algorithmically or manually refines the feasible region of the program's inputs and outputs with each iteration to fulfill evolving design requirements. 
 
 By employing computing power to evaluate more design permutations than a human alone is capable of, the proess is capable of producing an optimal design that mimics nature's evolutionary approach to design through genetic variation and selection. 
@@ -23,7 +22,7 @@ Designers then assess these options using their expertise and key performance in
 
 However, integrating AM constraints (speed of build, materials, build envelope, and accuracy) into generative design remains challenging, as ensuring all solutions are valid is complex.  
 
-Balancing multiple design objectives while limiting computational costs adds further challenges for designers. To overcome these difficulties, researchers propised a generative design method with manufacturing validation to improve  decision-making efficiency. 
+Balancing multiple design objectives while limiting computational costs adds further challenges for designers. To overcome these difficulties, researchers proposed a generative design method with manufacturing validation to improve  decision-making efficiency. 
 
 This method starts with a constructive solid geometry (CSG)-based technique to create smooth topology shapes with precise geometric control. 
 
@@ -39,4 +38,19 @@ Building on topology optimization methods, software providers introduced generat
 [[Dassault Systems perspective]]
 
 [[Trabecular structures and topology optimization]]
+
+
+[[Sigmund's TO AI review]]
+
+## Generative structures vs Topology Optimization
+
+[[Getlo.AI's perspective]]
+
+[[Thrust area GD and TO]]
+
+## Structures in aviation sustainability
+
+[[Advanced Air Mobility]]
+
+[[Novel commercial aircraft design]]
 
