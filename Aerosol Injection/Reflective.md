@@ -19,6 +19,18 @@ This note summarizes (verbatim) the key points from Reflective's substack
 
 [[Efficient formation of stratospheric aerosol for climate engineering by emission of condensible vapor from aircraft]]
 
+[[Dimension of Aircraft Exhaust Plumes at Cruise Conditions-Effects of Wake Vortices]]
+
+[[Large-eddy simulation of a turbulent jet and vortex sheet interaction-particle formation and evolution in the near field of an aircraft wake]]
+
+
+[[Dilution of Aircraft Exhaust Plumes at Cruise altitudes]]
+
+[[Engine Position Effects on Contrail Evolution for a Realistic Aircraft Configuration]]
+
+[[Combined Reynolds-Averaged Navier-Stokes-Large Eddy Simulations for an Aircraft Wake until Dissipation Regime]]
+
+[[Simulation of a Contrail Formation and Early Life Cycle for a Realistic Airliner Geometry]]
 
 
 ## Interview
