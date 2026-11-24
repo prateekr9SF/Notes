@@ -136,3 +136,42 @@ on page 6942, the authors explicitly recommend future investigations using:
 **The authors acknowledge that spatially nonuniform dilution across the plume cross-section may produce different nucleation rates, particle growth rates and particle distributions. 
 
 
+# Relevance of plume cross sectional area
+
+The authors discuss the plume cross-section in three contexts: 
+
+- Cross-sectional area estimation
+- Uniform mixing assumption
+- Spatial inhomogeneity in dilution
+
+## Uniform mixing assumption
+
+On page 6937, the authors explicitly state:
+
+** it should be noted that our simplified dilution parameterization assumes uniform mixing across the plume cross-section, representing average conditions within the exhaust plume**
+
+This is an important modeling assumption. At any given plume age, the model treats the entire cross-section as having spatially uniform thermodynamic conditions and species concentrations.
+
+![[Pasted image 20261124122816.png]]
+
+Their model does not distinguish between high-concentration regions within the vortex cores and low concentration regions elsewhere in the wake. 
+
+## Evolution of the plume cross-sectional area
+
+Figures 1, 2 and 3 present the temporal evolution of the plume cross-sectional area. 
+
+For the baseline aircraft configuration and dilution model, the authors report that the plume cross-sectional area reaches 37.3 km^2 after five days. 
+
+They also demonstrate that slower dilution results in slower expansion of the plume cross-section and slower cooling of the exhaust. 
+
+# Inhomogeneity across the plume cross-section
+
+Perhaps, the most important statement for my research appears on page 6942, section 4:
+
+** In addition, the likely inhomogeneity in dilution accross the plume cross-section my differentiate the nulceation and growth and hence particle size distributions, and studies using more accurate plume dispersion model alternatives such as the multilayered plume of a fully coupled LES-microphysics simulation should be carried out. 
+
+The authors therefore explicitly recognize that a single bulk dilution ratio may be insufficient to characterize aerosol evolution. 
+
+They also acknowledge that the injection location and engine architecture may influence the dilution characteristics and recommend using CFD to investigate these uncertainties. 
+
+
