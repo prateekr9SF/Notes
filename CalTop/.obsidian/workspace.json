@@ -13,15 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Filter matrix on Sensitivities.md",
+                "file": "Stiffness matrix assembly.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Filter matrix on Sensitivities"
+              "title": "Stiffness matrix assembly"
+            }
+          },
+          {
+            "id": "018defcfc3a6bfb3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "MBB beam.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "MBB beam"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -169,31 +184,43 @@
       "bases:Create new base": false
     }
   },
-  "active": "68194bb44ae4fe7f",
+  "active": "018defcfc3a6bfb3",
   "lastOpenFiles": [
+    "Test Cases.md",
+    "MBB beam.md",
+    "MBB Beam Ohloff.md",
+    "MDO architectures.md",
+    "Screenshot From 2026-06-26 15-35-02.png",
+    "Screenshot From 2026-06-26 15-29-43.png",
+    "Screenshot From 2026-06-26 15-08-15.png",
+    "Screenshot From 2026-06-26 14-48-38.png",
+    "Screenshot From 2026-06-26 14-39-05.png",
+    "Screenshot From 2026-06-26 14-36-14.png",
+    "Stiffness matrix assembly.md",
+    "Overview.md",
+    "Filter matrix on Density.md",
+    "Filter matrix assembly.md",
+    "Atomic operations.md",
+    "Density filtering.md",
+    "Mutex locking.md",
+    "Filter matrix on Sensitivities.md",
+    "oscillatory.md",
+    "Non Linear FEA.md",
+    "Multidisciplinary Feasibility.md",
+    "Why CalTop.md",
     "UCRM9.md",
     "Screenshot 2026-05-08 at 2.09.23 AM.png",
     "Screenshot 2026-05-08 at 1.49.18 AM.png",
     "Screenshot 2026-05-08 at 1.40.31 AM.png",
-    "Multidisciplinary Feasibility.md",
     "Aeroelastic tailoring.md",
     "Aeroelastic Tailoring Theory, Practice and Promise.md",
-    "Density filtering.md",
-    "Filter matrix on Sensitivities.md",
-    "Overview.md",
-    "Filter matrix assembly.md",
-    "Filter matrix on Density.md",
     "Aeroelastic coupling.md",
     "Communication.md",
     "Data mapping.md",
     "Iterative solvers for interface fixed-point equations.md",
-    "MDO architectures.md",
     "Local versus global stress constraint strategies in topology optimization- A comparative study.md",
-    "oscillatory.md",
     "Screenshot From 2026-05-07 13-55-32.png",
     "Stress.md",
-    "Multidisciplianry Feasibility.md",
-    "Non Linear FEA.md",
-    "tangent stiffness matrix.md"
+    "Multidisciplianry Feasibility.md"
   ]
 }

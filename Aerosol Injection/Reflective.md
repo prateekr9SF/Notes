@@ -32,6 +32,8 @@ This note summarizes (verbatim) the key points from Reflective's substack
 
 [[Simulation of a Contrail Formation and Early Life Cycle for a Realistic Airliner Geometry]]
 
+[[On nucleation pathways and particle Size Distribution Evolutions in Stratospheric Aircraft Exhaust Plumes with H2SO4 Enhancement]]
+
 
 ## Interview
 
