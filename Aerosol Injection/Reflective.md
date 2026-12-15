@@ -32,9 +32,23 @@ This note summarizes (verbatim) the key points from Reflective's substack
 
 [[Simulation of a Contrail Formation and Early Life Cycle for a Realistic Airliner Geometry]]
 
+[[Process Uncertainties for SO2-to-Aerosol Transformation in Stratospheric Aerosol Injection]]
+
+
+# Aircraft fundamentals
+
+[[General Characteristics of the Velocity Field]]
+
+[[The Vortex Wake]]
+
+[[The Real Flowfield Far Downstream of the Airplane]]
+
+[[RANS LES solution for farfield wake physics]]
+
+
+
 
 ## Interview
-
 
 [[LES vs. RANS]]
 
