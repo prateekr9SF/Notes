@@ -32,6 +32,8 @@ This note summarizes (verbatim) the key points from Reflective's substack
 
 [[Simulation of a Contrail Formation and Early Life Cycle for a Realistic Airliner Geometry]]
 
+[[On nucleation pathways and particle Size Distribution Evolutions in Stratospheric Aircraft Exhaust Plumes with H2SO4 Enhancement]]
+
 [[Process Uncertainties for SO2-to-Aerosol Transformation in Stratospheric Aerosol Injection]]
 
 
@@ -44,6 +46,9 @@ This note summarizes (verbatim) the key points from Reflective's substack
 [[The Real Flowfield Far Downstream of the Airplane]]
 
 [[RANS LES solution for farfield wake physics]]
+
+
+
 
 
 

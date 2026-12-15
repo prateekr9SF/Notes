@@ -1,4 +1,6 @@
-Place holder for why a tool like CalTop is necessary
+[[Why CalTop]]
+
+
 
 Refer to [[Local versus global stress constraint strategies in topology optimization- A comparative study]]
 
@@ -14,6 +16,9 @@ Refer to [[Non Linear FEA]]
 Refer to [[Aeroelastic coupling]]
 
 Refer to [[MDO architectures]]
+
+Refer to [[Stiffness matrix assembly]]
+
 
 
 Refer to [[Density filtering]]
